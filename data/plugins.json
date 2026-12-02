@@ -1,5 +1,175 @@
 [
   {
+    "id": "15224",
+    "name": "Trees pack",
+    "url": "https://forum.theotown.com/plugins/list?term=:15224",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=ewb2ncTDgqkMTslFKlOMG4Fnz18Zv1Ff",
+    "description": "Im Daffa from indonesia, i created plugin contains beautiful trees for your city and forest Ig: daffaadli_26",
+    "descriptionHtml": "Im Daffa from indonesia, i created plugin contains beautiful trees for your city and forest<br>\n<br>\n<br>\nIg: daffaadli_26",
+    "category": "Trees",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "28.97KB",
+      "bytes": 29665
+    },
+    "minVersion": "Any",
+    "author": "Daffaadly",
+    "authorId": "2218025",
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "2",
+    "downloads": 390,
+    "rating": {
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 11
+    }
+  },
+  {
+    "id": "15226",
+    "name": "Military site construction",
+    "url": "https://forum.theotown.com/plugins/list?term=:15226",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=OiH0CfBxVrDQZGw3in7RUa4kLSFOKxwv",
+    "description": "This plugin is my new military plugin. It has three buildings and three vehicles decoration with different frames for every vehicle. The first building costs 2500, has influence on police and management but generates noise. It has performance. This first building uses principally my own designs (even terrain is created by myself); only for the crane I used the design from world_0_0 on the world texture of forum, so credit to Theotown and Lobby.\\nThe second building is a site where military vehicles are prepared for military service. This building has influence on police and has a little influence on traffic. It costs 1200. The third building is a center directive command station. It costs 1500, has influence on police, management and fire department too and has performance. It generates 4 service cars. The vehicles decorations are created by myself and they are: mbt tank, military truck and light ifv. The mbt tank has 6 frames: two uses the original camouflage designed by myself, the second uses new camouflage (always designed by myself), the last is the mbt tank without any camouflage because it is in last preparation phases. The truck and ifv have only 4 frames: two have camouflage and two without camouflage. The decoration vehicles cost 40",
+    "descriptionHtml": "This plugin is my new military plugin. It has three buildings and three vehicles decoration with different frames for every vehicle. The first building costs 2500, has influence on police and management but generates noise. It has performance. This first building uses principally my own designs (even terrain is created by myself); only for the crane I used the design from world_0_0 on the world texture of forum, so credit to Theotown and Lobby.\\nThe second building is a site where military vehicles are prepared for military service. This building has influence on police and has a little influence on traffic. It costs 1200. The third building is a center directive command station. It costs 1500, has influence on police, management and fire department too and has performance. It generates 4 service cars. The vehicles decorations are created by myself and they are: mbt tank, military truck and light ifv. The mbt tank has 6 frames: two uses the original camouflage designed by myself, the second uses new camouflage (always designed by myself), the last is the mbt tank without any camouflage because it is in last preparation phases. The truck and ifv have only 4 frames: two have camouflage and two without camouflage. The decoration vehicles cost 40",
+    "category": "Packs",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "355.82KB",
+      "bytes": 364360
+    },
+    "minVersion": "Any",
+    "author": "S.S.C.A.F",
+    "authorId": "682550",
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "2",
+    "downloads": 224,
+    "rating": {
+      "score": 3,
+      "label": "MIXED",
+      "count": 2
+    }
+  },
+  {
+    "id": "15204",
+    "name": "Aria UI",
+    "url": "https://forum.theotown.com/plugins/list?term=:15204",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=kAMsD3p6sMRVgyCDx8zt5FB7NtnsJnIW",
+    "description": "V1 • 25 Nov 2026 Aria UI introduces a minimal and distinctive interface style to TheoTown, featuring flat panels with selectively bordered corners instead of conventional full outlines. This subtle design approach creates a clean, structured appearance while giving interface elements a unique visual identity. Simple, understated, and designed for those who appreciate thoughtful UI details. Credits: Original design by YakkaWorks. Official Website: https://yakkaworks.github.io/ Customer Support: yakkaworks@gmail.com",
+    "descriptionHtml": "V1 • 25 Nov 2026<br>\n<br>\nAria UI introduces a minimal and distinctive interface style to TheoTown, featuring flat panels with selectively bordered corners instead of conventional full outlines. This subtle design approach creates a clean, structured appearance while giving interface elements a unique visual identity. Simple, understated, and designed for those who appreciate thoughtful UI details.<br>\n<br>\nCredits: Original design by YakkaWorks.<br>\n<br>\nOfficial Website: https://yakkaworks.github.io/<br>\nCustomer Support: yakkaworks@gmail.com",
+    "category": "Themes",
+    "price": {
+      "amount": 40,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "16.57KB",
+      "bytes": 16968
+    },
+    "minVersion": "1.12.95",
+    "author": "Yakka Works",
+    "authorId": "10216",
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "3",
+    "downloads": 7,
+    "rating": {
+      "score": null,
+      "label": null,
+      "count": 0
+    }
+  },
+  {
+    "id": "15203",
+    "name": "Panelki UI",
+    "url": "https://forum.theotown.com/plugins/list?term=:15203",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=zm4XftINIsOyHlihdKHoncdgyH5jkcqA",
+    "description": "V1 • 25 Nov 2026 Panelki UI brings a simple yet modern appearance to TheoTown through its flat-colored and translucent interface elements. Combining subtle transparency with clean, solid surfaces, this theme creates a lightweight visual experience that keeps the interface looking organized without unnecessary decoration. Credits: Original design by YakkaWorks. Official Website: https://yakkaworks.github.io/ Customer Support: yakkaworks@gmail.com",
+    "descriptionHtml": "V1 • 25 Nov 2026<br>\n<br>\nPanelki UI brings a simple yet modern appearance to TheoTown through its flat-colored and translucent interface elements. Combining subtle transparency with clean, solid surfaces, this theme creates a lightweight visual experience that keeps the interface looking organized without unnecessary decoration.<br>\n<br>\nCredits: Original design by YakkaWorks.<br>\n<br>\nOfficial Website: https://yakkaworks.github.io/<br>\nCustomer Support: yakkaworks@gmail.com",
+    "category": "Themes",
+    "price": {
+      "amount": 40,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "15.37KB",
+      "bytes": 15739
+    },
+    "minVersion": "1.12.95",
+    "author": "Yakka Works",
+    "authorId": "10216",
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "3",
+    "downloads": 4,
+    "rating": {
+      "score": null,
+      "label": null,
+      "count": 0
+    }
+  },
+  {
+    "id": "15202",
+    "name": "i3pt UI",
+    "url": "https://forum.theotown.com/plugins/list?term=:15202",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=23SLuMHGjEBrvq1Z6HEFTWThLBfYZUyu",
+    "description": "V1 • 25 Nov 2026 Inspired by the distinctive tiling window manager aesthetic of i3wm, i3pt UI brings a functional, minimalist look to TheoTown. Featuring a clean layout, sharp visual elements, and a utilitarian design language, this theme takes inspiration from the world of Linux desktop environments and brings a touch of that experience into the game. Credits: i3wm developers for the original design inspiration. Official Website: https://yakkaworks.github.io/ Customer Support: yakkaworks@gmail.com",
+    "descriptionHtml": "V1 • 25 Nov 2026<br>\n<br>\nInspired by the distinctive tiling window manager aesthetic of i3wm, i3pt UI brings a functional, minimalist look to TheoTown. Featuring a clean layout, sharp visual elements, and a utilitarian design language, this theme takes inspiration from the world of Linux desktop environments and brings a touch of that experience into the game.<br>\n<br>\nCredits: i3wm developers for the original design inspiration.<br>\n<br>\nOfficial Website: https://yakkaworks.github.io/<br>\nCustomer Support: yakkaworks@gmail.com",
+    "category": "Themes",
+    "price": {
+      "amount": 40,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "15.29KB",
+      "bytes": 15657
+    },
+    "minVersion": "1.12.95",
+    "author": "Yakka Works",
+    "authorId": "10216",
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "3",
+    "downloads": 9,
+    "rating": {
+      "score": null,
+      "label": null,
+      "count": 0
+    }
+  },
+  {
     "id": "15147",
     "name": "Banana tree",
     "url": "https://forum.theotown.com/plugins/list?term=:15147",
@@ -26,11 +196,11 @@
     "authorId": "2231435",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "27",
-    "downloads": 279,
+    "downloads": 322,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 6
+      "count": 7
     }
   },
   {
@@ -60,11 +230,11 @@
     "authorId": "1306769",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 763,
+    "downloads": 891,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 7
+      "count": 9
     }
   },
   {
@@ -94,11 +264,11 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 1309,
+    "downloads": 1615,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 8
+      "count": 10
     }
   },
   {
@@ -128,7 +298,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 882,
+    "downloads": 1035,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -162,10 +332,10 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 801,
+    "downloads": 976,
     "rating": {
-      "score": 4,
-      "label": "POSITIVE",
+      "score": 3,
+      "label": "MIXED",
       "count": 8
     }
   },
@@ -196,7 +366,7 @@
     "authorId": "2231435",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "4",
-    "downloads": 486,
+    "downloads": 573,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -230,11 +400,11 @@
     "authorId": "1249060",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 1425,
+    "downloads": 1604,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 14
+      "count": 15
     }
   },
   {
@@ -264,7 +434,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 249,
+    "downloads": 284,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -298,7 +468,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "9",
-    "downloads": 969,
+    "downloads": 1135,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -332,11 +502,11 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "8",
-    "downloads": 1336,
+    "downloads": 1533,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 9
+      "count": 10
     }
   },
   {
@@ -366,11 +536,11 @@
     "authorId": "1199097",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 1220,
+    "downloads": 1407,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 8
+      "count": 9
     }
   },
   {
@@ -400,11 +570,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 1132,
+    "downloads": 1316,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 7
+      "count": 8
     }
   },
   {
@@ -434,11 +604,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 1006,
+    "downloads": 1163,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 9
+      "count": 10
     }
   },
   {
@@ -468,11 +638,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 1168,
+    "downloads": 1348,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 10
+      "count": 11
     }
   },
   {
@@ -502,11 +672,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 1130,
+    "downloads": 1304,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 7
+      "count": 8
     }
   },
   {
@@ -536,11 +706,11 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 1758,
+    "downloads": 2026,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 6
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 9
     }
   },
   {
@@ -570,11 +740,11 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 2088,
+    "downloads": 2408,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 20
+      "count": 23
     }
   },
   {
@@ -604,7 +774,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 539,
+    "downloads": 600,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -638,7 +808,7 @@
     "authorId": "1021137",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 636,
+    "downloads": 691,
     "rating": {
       "score": 2,
       "label": "NEGATIVE",
@@ -672,11 +842,11 @@
     "authorId": "1827738",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 497,
+    "downloads": 577,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 2
+      "count": 4
     }
   },
   {
@@ -706,7 +876,7 @@
     "authorId": "1019836",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 261,
+    "downloads": 290,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -740,7 +910,7 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 532,
+    "downloads": 574,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -774,7 +944,7 @@
     "authorId": "2227444",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 352,
+    "downloads": 381,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -808,7 +978,7 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 561,
+    "downloads": 609,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -842,7 +1012,7 @@
     "authorId": "315683",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 953,
+    "downloads": 1065,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -876,7 +1046,7 @@
     "authorId": "1241937",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 216,
+    "downloads": 238,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -910,7 +1080,7 @@
     "authorId": "1169481",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 2528,
+    "downloads": 2740,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -944,7 +1114,7 @@
     "authorId": "531460",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 874,
+    "downloads": 963,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -978,7 +1148,7 @@
     "authorId": "682550",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 714,
+    "downloads": 779,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1012,7 +1182,7 @@
     "authorId": "2039132",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "3",
-    "downloads": 343,
+    "downloads": 367,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1046,7 +1216,7 @@
     "authorId": "2039132",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "4",
-    "downloads": 209,
+    "downloads": 227,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1080,7 +1250,7 @@
     "authorId": "862856",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 513,
+    "downloads": 542,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1114,7 +1284,7 @@
     "authorId": "1931483",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 1372,
+    "downloads": 1447,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1148,7 +1318,7 @@
     "authorId": "1283101",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "7",
-    "downloads": 672,
+    "downloads": 720,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1182,7 +1352,7 @@
     "authorId": "1083156",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 2655,
+    "downloads": 2823,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1216,7 +1386,7 @@
     "authorId": "816803",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 954,
+    "downloads": 1001,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1250,7 +1420,7 @@
     "authorId": "2060627",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 3832,
+    "downloads": 4179,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1284,11 +1454,11 @@
     "authorId": "1019836",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 3659,
+    "downloads": 4016,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 30
+      "count": 31
     }
   },
   {
@@ -1318,7 +1488,7 @@
     "authorId": "2220262",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 2324,
+    "downloads": 2428,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1352,7 +1522,7 @@
     "authorId": "22978",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 170,
+    "downloads": 174,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1386,7 +1556,7 @@
     "authorId": "1981212",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "8",
-    "downloads": 1115,
+    "downloads": 1168,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1420,11 +1590,11 @@
     "authorId": "894286",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 2874,
+    "downloads": 3012,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 17
+      "count": 18
     }
   },
   {
@@ -1454,7 +1624,7 @@
     "authorId": "816803",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 1197,
+    "downloads": 1237,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1488,7 +1658,7 @@
     "authorId": "2050504",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "3",
-    "downloads": 666,
+    "downloads": 699,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1522,11 +1692,11 @@
     "authorId": "1961019",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 2453,
+    "downloads": 2558,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 16
+      "count": 17
     }
   },
   {
@@ -1556,7 +1726,7 @@
     "authorId": "2050504",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 917,
+    "downloads": 968,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1590,7 +1760,7 @@
     "authorId": "1021137",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 1833,
+    "downloads": 1884,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1624,7 +1794,7 @@
     "authorId": "490090",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "7",
-    "downloads": 2435,
+    "downloads": 2519,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1658,7 +1828,7 @@
     "authorId": "1894841",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "2",
-    "downloads": 758,
+    "downloads": 784,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1692,7 +1862,7 @@
     "authorId": "682550",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "3",
-    "downloads": 868,
+    "downloads": 924,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1726,7 +1896,7 @@
     "authorId": "587116",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "2",
-    "downloads": 1297,
+    "downloads": 1346,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1760,7 +1930,7 @@
     "authorId": "1306769",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 1368,
+    "downloads": 1439,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1794,7 +1964,7 @@
     "authorId": "2050504",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "2",
-    "downloads": 503,
+    "downloads": 535,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1828,7 +1998,7 @@
     "authorId": "601724",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "3",
-    "downloads": 599,
+    "downloads": 619,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1862,7 +2032,7 @@
     "authorId": "10174",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "5",
-    "downloads": 1061,
+    "downloads": 1102,
     "rating": {
       "score": 2,
       "label": "NEGATIVE",
@@ -1896,11 +2066,11 @@
     "authorId": "756209",
     "uploadDate": "17 Nov 2026, 18:12",
     "version": "2",
-    "downloads": 4782,
+    "downloads": 5115,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 25
+      "count": 28
     }
   },
   {
@@ -1998,7 +2168,7 @@
     "authorId": "1894841",
     "uploadDate": "16 Nov 2026, 19:18",
     "version": "4",
-    "downloads": 1038,
+    "downloads": 1065,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2032,7 +2202,7 @@
     "authorId": "2198378",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "10",
-    "downloads": 1069,
+    "downloads": 1101,
     "rating": {
       "score": 2,
       "label": "NEGATIVE",
@@ -2066,7 +2236,7 @@
     "authorId": "2215277",
     "uploadDate": "16 Nov 2026, 19:18",
     "version": "2",
-    "downloads": 1383,
+    "downloads": 1416,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2100,11 +2270,11 @@
     "authorId": "2226146",
     "uploadDate": "16 Nov 2026, 19:18",
     "version": "3",
-    "downloads": 3358,
+    "downloads": 3525,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 25
+      "count": 26
     }
   },
   {
@@ -2542,7 +2712,7 @@
     "authorId": "22978",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "4",
-    "downloads": 456,
+    "downloads": 465,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2610,7 +2780,7 @@
     "authorId": "1102712",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "15",
-    "downloads": 827,
+    "downloads": 839,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -3052,7 +3222,7 @@
     "authorId": "1102712",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "16",
-    "downloads": 1638,
+    "downloads": 1688,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -3358,7 +3528,7 @@
     "authorId": "661822",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "5",
-    "downloads": 1900,
+    "downloads": 1925,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -3426,7 +3596,7 @@
     "authorId": "490090",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "9",
-    "downloads": 3530,
+    "downloads": 3586,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -3562,7 +3732,7 @@
     "authorId": "1894841",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "7",
-    "downloads": 1465,
+    "downloads": 1540,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -4310,7 +4480,7 @@
     "authorId": "343527",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "9",
-    "downloads": 1053,
+    "downloads": 1062,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -4820,7 +4990,7 @@
     "authorId": "171359",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 2065,
+    "downloads": 2134,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -7335,7 +7505,7 @@
     "authorId": "2060627",
     "uploadDate": "16 Nov 2026, 19:18",
     "version": "7",
-    "downloads": 16282,
+    "downloads": 16544,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -8571,7 +8741,7 @@
     "name": "Puerta de Hierro-Final edition",
     "url": "https://forum.theotown.com/plugins/list?term=:14686",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=DMiwqCZ2l8E2NrjgESGBfaiiHlVGfaKG",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=eVwu2g3jZVK1uUBarpxoPM8qxdB3pkPb",
     "description": "UPDATE V24.11.26 - What's new? New buildings from the Puerta de Hierro district, located in the municipality of Zapopan, Jalisco, Mexico. (Full list of buildings at the bottom of this description) After months of working on this project, we've reached its final edition. Thank you so much to everyone who enjoyed this great project, see you soon in my next big project. -Pisaac Buildings included in version 9.8.26: 1 | Torre BBVA Andares (C3) 2 | Torre Icon 23 (C3) 3 | IOS OFFICES Andares Corporativo (Trees by Ren, C3) 4 | Torre Attala Living (R3) Buildings included in version 8.11.26: 1 | Torre Celtis (C3) 2 | Dos Puntas Corporativo (C3) 3 | Corporativo Aura 7(C3) 4 | Aura Altitude (R3) Buildings included in version 24.11.26: 1 | Acueducto360 (North and South Towers, R3) 2 | Andares Corporativo Patria (C3) 3 | Torre Titanium (R3) 4 | Torre Skalia (C3)",
     "descriptionHtml": "UPDATE V24.11.26 - What's new?<br>\nNew buildings from the Puerta de Hierro district, located in the municipality of Zapopan, Jalisco, Mexico. (Full list of buildings at the bottom of this description)<br>\n<br>\nAfter months of working on this project, we've reached its final edition. Thank you so much to everyone who enjoyed this great project, see you soon in my next big project.<br>\n<br>\n-Pisaac<br>\n<br>\nBuildings included in version 9.8.26:<br>\n1 | Torre BBVA Andares (C3)<br>\n2 | Torre Icon 23 (C3)<br>\n3 | IOS OFFICES Andares Corporativo (Trees by Ren, C3)<br>\n4 | Torre Attala Living (R3)<br>\n<br>\nBuildings included in version 8.11.26:<br>\n1 | Torre Celtis (C3)<br>\n2 | Dos Puntas Corporativo (C3)<br>\n3 | Corporativo Aura 7(C3)<br>\n4 | Aura Altitude (R3)<br>\n<br>\nBuildings included in version 24.11.26:<br>\n1 | Acueducto360 (North and South Towers, R3)<br>\n2 | Andares Corporativo Patria (C3)<br>\n3 | Torre Titanium (R3)<br>\n4 | Torre Skalia (C3)",
     "category": "Packs",
@@ -8591,13 +8761,13 @@
     "minVersion": "Any",
     "author": "Pisaac",
     "authorId": "626674",
-    "uploadDate": "27 Nov 2026, 18:43",
-    "version": "12",
-    "downloads": 8738,
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "14",
+    "downloads": 8976,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 52
+      "count": 53
     }
   },
   {
@@ -11857,7 +12027,7 @@
     "authorId": "1021137",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "18",
-    "downloads": 42384,
+    "downloads": 42434,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -12367,7 +12537,7 @@
     "authorId": "1021137",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "7",
-    "downloads": 38595,
+    "downloads": 38788,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -12809,7 +12979,7 @@
     "authorId": "149434",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 4508,
+    "downloads": 4570,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -13013,7 +13183,7 @@
     "authorId": "1021137",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "16",
-    "downloads": 330581,
+    "downloads": 330808,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -14407,7 +14577,7 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 4125,
+    "downloads": 4175,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -15053,7 +15223,7 @@
     "authorId": "149434",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "4",
-    "downloads": 5229,
+    "downloads": 5293,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -15461,7 +15631,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "26",
-    "downloads": 8582,
+    "downloads": 8680,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -15835,11 +16005,11 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 24024,
+    "downloads": 24328,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 90
+      "count": 92
     }
   },
   {
@@ -15971,11 +16141,11 @@
     "authorId": "1241937",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "14",
-    "downloads": 2228,
+    "downloads": 2242,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 16
+      "count": 17
     }
   },
   {
@@ -16277,11 +16447,11 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 4058,
+    "downloads": 4092,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 14
+      "count": 15
     }
   },
   {
@@ -18929,7 +19099,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "17",
-    "downloads": 16648,
+    "downloads": 16806,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -20391,7 +20561,7 @@
     "authorId": "1117299",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 16477,
+    "downloads": 16567,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -20425,7 +20595,7 @@
     "authorId": "1117299",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 13679,
+    "downloads": 13779,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -20459,7 +20629,7 @@
     "authorId": "683743",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "5",
-    "downloads": 27707,
+    "downloads": 27863,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -21356,8 +21526,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:14025",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=no1iC9MmKBS6IU5Lco9OE6h0D8nFMaFo",
-    "description": "An elevated train station, 2 level height, 3×7 area. Night animation will update later. This one is my 20th store plugin, also the 10th station building plugin. Thanks for your download~",
-    "descriptionHtml": "An elevated train station, 2 level height, 3×7 area.<br>\nNight animation will update later.<br>\nThis one is my 20th store plugin, also the 10th station building plugin.<br>\nThanks for your download~<br>",
+    "description": "An elevated train station, 2 level height, 3×7 area. Night animation updated. This one is my 20th store plugin, also the 10th station building plugin. Thanks for your download~",
+    "descriptionHtml": "An elevated train station, 2 level height, 3×7 area.<br>\nNight animation updated.<br>\nThis one is my 20th store plugin, also the 10th station building plugin.<br>\nThanks for your download~<br>",
     "category": "Transport",
     "price": {
       "amount": 30,
@@ -21369,19 +21539,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "159.93KB",
-      "bytes": 163768
+      "raw": "127.72KB",
+      "bytes": 130785
     },
     "minVersion": "1.12.29",
     "author": "youkyuu",
     "authorId": "1019836",
-    "uploadDate": "08 Jun 2026, 16:03",
-    "version": "3",
-    "downloads": 10099,
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "5",
+    "downloads": 14197,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 41
+      "count": 56
     }
   },
   {
@@ -22125,11 +22295,11 @@
     "authorId": "1019836",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 24541,
+    "downloads": 24744,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 132
+      "count": 134
     }
   },
   {
@@ -22580,8 +22750,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:6671",
     "certified": true,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=3VgQqlEATR6w46TRIHUEEsL16yi5oqdd",
-    "description": "This plugin will take the game to the next level, literally. It incorporates anime graphics into TheoTown. These new graphics are vibrant, dynamic, and will bring a whole new level of excitement to your city building experience. Thanks to Kulche for the graphics. This update fixes incompatibility with Classic Icons plugin.",
-    "descriptionHtml": "This plugin will take the game to the next level, literally. It incorporates anime graphics into TheoTown. These new graphics are vibrant, dynamic, and will bring a whole new level of excitement to your city building experience.<br>\n<br>\nThanks to Kulche for the graphics.<br>\n<br>\nThis update fixes incompatibility with Classic Icons plugin.",
+    "description": "This plugin will take the game to the next level, literally. It incorporates anime graphics into TheoTown. These new graphics are vibrant, dynamic, and will bring a whole new level of excitement to your city building experience. This update fixes incompatibility with Classic Icons plugin.",
+    "descriptionHtml": "This plugin will take the game to the next level, literally. It incorporates anime graphics into TheoTown. These new graphics are vibrant, dynamic, and will bring a whole new level of excitement to your city building experience.<br>\n<br>\nThis update fixes incompatibility with Classic Icons plugin.",
     "category": "Official Game Extensions",
     "price": {
       "amount": 30,
@@ -22599,13 +22769,13 @@
     "minVersion": "1.10.28",
     "author": "Lobby",
     "authorId": "15",
-    "uploadDate": "30 Nov 2026, 22:00",
-    "version": "14",
-    "downloads": 993723,
+    "uploadDate": "2 Dec 2026, 06:36",
+    "version": "15",
+    "downloads": 993972,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 5312
+      "count": 5317
     }
   },
   {
@@ -24606,7 +24776,7 @@
     "authorId": "601724",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "51",
-    "downloads": 85173,
+    "downloads": 85212,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -25082,7 +25252,7 @@
     "authorId": "683743",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "14",
-    "downloads": 14685,
+    "downloads": 14777,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -26850,7 +27020,7 @@
     "authorId": "227382",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "22",
-    "downloads": 86477,
+    "downloads": 86590,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -46262,7 +46432,7 @@
     "authorId": "1873054",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "3",
-    "downloads": 8656,
+    "downloads": 8669,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -58160,7 +58330,7 @@
     "authorId": "1021137",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "9",
-    "downloads": 44410,
+    "downloads": 44480,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -67169,7 +67339,7 @@
     "authorId": "1021137",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "7",
-    "downloads": 10401,
+    "downloads": 10483,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -120371,7 +120541,7 @@
     "authorId": "11169",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "8",
-    "downloads": 17426,
+    "downloads": 17442,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -121595,7 +121765,7 @@
     "authorId": "154124",
     "uploadDate": "19 Nov 2026, 18:00",
     "version": "10",
-    "downloads": 1984930,
+    "downloads": 1985421,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
