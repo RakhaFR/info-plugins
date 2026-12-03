@@ -1,10 +1,11 @@
 {
-  "scrapeDate": "2026-12-02T06:36:24.660Z",
-  "totalPlugins": 5200,
+  "scrapeDate": "2026-12-03T11:01:29.462Z",
+  "totalPlugins": 5201,
   "totalPages": 5,
-  "totalDownloads": 431127274,
+  "totalDownloads": 431137205,
   "certifiedCreators": 582,
   "categoryStats": {
+    "Decorations": 444,
     "Trees": 95,
     "Packs": 302,
     "Themes": 15,
@@ -15,7 +16,6 @@
     "Residential": 794,
     "Parks, Sports and Management": 363,
     "Other": 214,
-    "Decorations": 443,
     "Transport": 274,
     "Religion and Culture": 272,
     "Road decoration": 65,
@@ -31,9 +31,9 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "POSITIVE": 2646,
     "MIXED": 312,
-    "VERY POSITIVE": 2193,
+    "POSITIVE": 2644,
+    "VERY POSITIVE": 2196,
     "NEGATIVE": 40,
     "VERY NEGATIVE": 1
   },
