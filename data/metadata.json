@@ -1,8 +1,8 @@
 {
-  "scrapeDate": "2026-12-05T17:47:38.891Z",
+  "scrapeDate": "2026-12-06T10:12:57.797Z",
   "totalPlugins": 5209,
-  "totalPages": 5,
-  "totalDownloads": 431181472,
+  "totalPages": 3,
+  "totalDownloads": 431186763,
   "certifiedCreators": 582,
   "categoryStats": {
     "Parks, Sports and Management": 365,
@@ -31,11 +31,12 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "VERY POSITIVE": 2201,
-    "MIXED": 314,
-    "POSITIVE": 2646,
-    "VERY NEGATIVE": 1,
-    "NEGATIVE": 39
+    "VERY POSITIVE": 2199,
+    "MIXED": 313,
+    "NEGATIVE": 40,
+    "POSITIVE": 2649,
+    "VERY NEGATIVE": 3
   },
-  "source": "https://forum.theotown.com/plugins/list"
+  "source": "https://forum.theotown.com/plugins/list",
+  "lastVerified": "2026-12-06T10:25:52.837Z"
 }
