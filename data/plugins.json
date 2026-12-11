@@ -1,5 +1,175 @@
 [
   {
+    "id": "15268",
+    "name": "Cross Arch Bridge",
+    "url": "https://forum.theotown.com/plugins/list?term=:15268",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=QyVoFAmVpQPiTGncE40tA6uMKFR1v8LU",
+    "description": "A single arch bridge that roads cross below its arch structure. The origin is in Astana. Category: award; Size:16x1. Adapting to 2 level height and 2 tiles width roads Having light animations.",
+    "descriptionHtml": "A single arch bridge that roads cross below its arch structure.<br>\nThe origin is in Astana.<br>\nCategory: award;<br>\nSize:16x1.<br>\nAdapting to 2 level height and 2 tiles width roads<br>\nHaving light animations.<br>",
+    "category": "Transport",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "63.12KB",
+      "bytes": 64635
+    },
+    "minVersion": "1.12.29",
+    "author": "youkyuu",
+    "authorId": "1019836",
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "2",
+    "downloads": 348,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 2
+    }
+  },
+  {
+    "id": "15271",
+    "name": "2 River Terrace",
+    "url": "https://forum.theotown.com/plugins/list?term=:15271",
+    "certified": true,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=v6Iorvxzs2Vdsj3JTda7ALbhLL1Lhryc",
+    "description": "2 River Terrace is a luxury condominium in a serene enclave of Manhattan's Battery Park City.",
+    "descriptionHtml": "2 River Terrace is a luxury condominium in a serene enclave of Manhattan's Battery Park City.",
+    "category": "Residential",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "26.29KB",
+      "bytes": 26921
+    },
+    "minVersion": "Any",
+    "author": "Kingofatl",
+    "authorId": "1199097",
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "2",
+    "downloads": 278,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 2
+    }
+  },
+  {
+    "id": "15272",
+    "name": "40 Worth Street",
+    "url": "https://forum.theotown.com/plugins/list?term=:15272",
+    "certified": true,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=7ghY7fRBsZFku0kxqs28fHPRc2HejH33",
+    "description": "40 Worth Street is a Neo-classical building locatedin Tribeca Manhattan, New York City.",
+    "descriptionHtml": "40 Worth Street is a Neo-classical building locatedin Tribeca Manhattan, New York City.",
+    "category": "Commercial",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "35.05KB",
+      "bytes": 35891
+    },
+    "minVersion": "Any",
+    "author": "Kingofatl",
+    "authorId": "1199097",
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "2",
+    "downloads": 278,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 4
+    }
+  },
+  {
+    "id": "15249",
+    "name": "Our Lady of Good Counsel",
+    "url": "https://forum.theotown.com/plugins/list?term=:15249",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=oC71ZAN1TLmH5r9mjTbNVUivPJf4TTnU",
+    "description": "a small Baroque church dedicated to Our Lady of Good Counsel (hamlet of Pratalborato, Piedmont, Italy). Influences: Religion: 20 Culture: 10 Cost: 100",
+    "descriptionHtml": "a small Baroque church dedicated to Our Lady of Good Counsel (hamlet of Pratalborato, Piedmont, Italy).<br>\n<br>\nInfluences:<br>\nReligion: 20<br>\nCulture: 10<br>\n<br>\nCost: 100",
+    "category": "Religion and Culture",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "2.62KB",
+      "bytes": 2683
+    },
+    "minVersion": "Any",
+    "author": "Pralent",
+    "authorId": "2039132",
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "3",
+    "downloads": 58,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 2
+    }
+  },
+  {
+    "id": "15270",
+    "name": "New Revolutionary Pack Res_Aw",
+    "url": "https://forum.theotown.com/plugins/list?term=:15270",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=Ush60iN82JVXbGDXUp53phK55taTtzr7",
+    "description": "Second International revolutionary buildings \"text\": \"This is the new plugin pack about my fictional Revolutionary theme. It has 6 buildings. The first building is the International Congress of Popular Assembly. It is for award, costs 5500 , has influence on: management, culture and park. For realising the fire I used the frames from world texture forum so credit to Theotown and Lobby. The other 5 buildings are residential buildings. The biggest building is 8x8, the other buildings are 4x4. All residential buildings have smoke animation (smoke06). The tree, is from redwood.png of the forum world texture, so credit to Theotown and Lobby. The plants and terrain used to realised the little green area closed in the fence (in residential building 8x8) are from tree_shadows.png and world_0_0.png of world texture forum so credit to Theotown and Lobby. The building 8x8 has 1200 people and generates 8 rci cars. The buildings without three, have 250 people and generate 4 RCI cars. The last two buildings have 350 people and generate 5 RCI cars. All 6 buildings necessity road. The rest of terrain for all buildings have been created by myself (even the plants in the award building have been created by myself).",
+    "descriptionHtml": "Second International revolutionary buildings<br>\n  \"text\": \"This is the new plugin pack about my fictional Revolutionary theme. It has 6 buildings. The first building is the International Congress of Popular Assembly. It is for award, costs 5500 , has influence on: management, culture and park. For realising the fire I used the frames from world texture forum so credit to Theotown and Lobby. The other 5 buildings are residential buildings. The biggest building is 8x8, the other buildings are 4x4. All residential buildings have smoke animation (smoke06). The tree, is from redwood.png of the forum world texture, so credit to Theotown and Lobby. The plants and terrain used to realised the little green area closed in the fence (in residential building 8x8) are from tree_shadows.png and  world_0_0.png of world texture forum so credit to Theotown and Lobby. The building 8x8 has 1200 people and generates 8 rci cars. The buildings without three, have 250 people and generate 4 RCI cars. The last two buildings have 350 people and generate 5 RCI cars. All 6 buildings necessity road. The rest of terrain for all buildings have been created by myself (even the plants in the award building have been created by myself).",
+    "category": "Packs",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "335.18KB",
+      "bytes": 343224
+    },
+    "minVersion": "Any",
+    "author": "S.S.C.A.F",
+    "authorId": "682550",
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "4",
+    "downloads": 112,
+    "rating": {
+      "score": null,
+      "label": null,
+      "count": 0
+    }
+  },
+  {
     "id": "15236",
     "name": "Consulate General of China",
     "url": "https://forum.theotown.com/plugins/list?term=:15236",
@@ -26,11 +196,11 @@
     "authorId": "1252908",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 1459,
+    "downloads": 1619,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 10
+      "count": 11
     }
   },
   {
@@ -60,7 +230,7 @@
     "authorId": "2198378",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 609,
+    "downloads": 672,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -94,11 +264,11 @@
     "authorId": "952975",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 1126,
+    "downloads": 1216,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 12
+      "count": 13
     }
   },
   {
@@ -128,11 +298,11 @@
     "authorId": "682550",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 529,
+    "downloads": 573,
     "rating": {
       "score": 3,
       "label": "MIXED",
-      "count": 6
+      "count": 7
     }
   },
   {
@@ -162,11 +332,11 @@
     "authorId": "1019836",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 2596,
+    "downloads": 2878,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 13
+      "count": 14
     }
   },
   {
@@ -196,11 +366,11 @@
     "authorId": "171359",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 1089,
+    "downloads": 1226,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 6
+      "count": 8
     }
   },
   {
@@ -230,11 +400,11 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 3696,
+    "downloads": 4065,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 33
+      "count": 38
     }
   },
   {
@@ -264,11 +434,11 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 467,
+    "downloads": 515,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 11
+      "count": 12
     }
   },
   {
@@ -298,7 +468,7 @@
     "authorId": "2178541",
     "uploadDate": "3 Dec 2026, 11:01",
     "version": "6",
-    "downloads": 946,
+    "downloads": 987,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -332,11 +502,11 @@
     "authorId": "2218025",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 1837,
+    "downloads": 1991,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 20
+      "count": 22
     }
   },
   {
@@ -366,7 +536,7 @@
     "authorId": "682550",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 1122,
+    "downloads": 1175,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -400,7 +570,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 91,
+    "downloads": 95,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -434,7 +604,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 132,
+    "downloads": 140,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -468,7 +638,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 134,
+    "downloads": 138,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -477,15 +647,15 @@
   },
   {
     "id": "15147",
-    "name": "Banana tree",
+    "name": "Tropical Banana Trees Pack",
     "url": "https://forum.theotown.com/plugins/list?term=:15147",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=TPWnRh2LCaHnk0exQHtPHP8NshKsGgHd",
-    "description": "A collection of 15 banana tree variants with slender trunks and broad green leaves, designed for tropical environments",
-    "descriptionHtml": "A collection of 15 banana tree variants with slender trunks and broad green leaves, designed for tropical environments",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=yoDuvChCN26zUFsvqCud6z6xcxJlpkLp",
+    "description": "Add variety to your collection with this set of tropical banana trees. The collection includes banana trees in various sizes—small, medium, and large—featuring greenish-brown trunks and large, vibrant green leaves that spread out in different directions. With their diverse leaf shapes, they offer a highly realistic and natural appearance. Perfect for decorating gardens, farms, tropical-themed villages, or natural landscapes, these banana trees will seamlessly enhance your town with a rustic, tropical atmosphere.",
+    "descriptionHtml": "Add variety to your collection with this set of tropical banana trees. The collection includes banana trees in various sizes—small, medium, and large—featuring greenish-brown trunks and large, vibrant green leaves that spread out in different directions. With their diverse leaf shapes, they offer a highly realistic and natural appearance. Perfect for decorating gardens, farms, tropical-themed villages, or natural landscapes, these banana trees will seamlessly enhance your town with a rustic, tropical atmosphere.",
     "category": "Trees",
     "price": {
-      "amount": 40,
+      "amount": 30,
       "currency": "diamonds"
     },
     "platforms": [
@@ -494,15 +664,15 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "33.14KB",
-      "bytes": 33935
+      "raw": "66.16KB",
+      "bytes": 67748
     },
     "minVersion": "Any",
     "author": "Khomdlb2",
     "authorId": "2231435",
-    "uploadDate": "5 Dec 2026, 17:47",
-    "version": "28",
-    "downloads": 586,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "35",
+    "downloads": 647,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -536,11 +706,11 @@
     "authorId": "1306769",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 1490,
+    "downloads": 1536,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 11
+      "count": 13
     }
   },
   {
@@ -570,7 +740,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2663,
+    "downloads": 2752,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -604,7 +774,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 1626,
+    "downloads": 1678,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -638,11 +808,11 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 1565,
+    "downloads": 1630,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 12
+      "count": 13
     }
   },
   {
@@ -672,7 +842,7 @@
     "authorId": "2231435",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "5",
-    "downloads": 918,
+    "downloads": 949,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -706,7 +876,7 @@
     "authorId": "1249060",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 2440,
+    "downloads": 2505,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -740,7 +910,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 492,
+    "downloads": 513,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -774,11 +944,11 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "9",
-    "downloads": 2020,
+    "downloads": 2118,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 14
+      "count": 15
     }
   },
   {
@@ -808,11 +978,11 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "8",
-    "downloads": 2307,
+    "downloads": 2368,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 13
+      "count": 14
     }
   },
   {
@@ -842,11 +1012,11 @@
     "authorId": "1199097",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 2175,
+    "downloads": 2252,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 11
+      "count": 13
     }
   },
   {
@@ -876,11 +1046,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2037,
+    "downloads": 2100,
     "rating": {
-      "score": 4,
-      "label": "POSITIVE",
-      "count": 10
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 11
     }
   },
   {
@@ -889,9 +1059,9 @@
     "url": "https://forum.theotown.com/plugins/list?term=:15211",
     "certified": true,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=K61iyUbuzj1p9Ogzf0jv7EVWHKada1F4",
-    "description": "40 Fultn Street is a Commerical office buildinglocated in Downtown Manhattan, New York City.",
-    "descriptionHtml": "40 Fultn Street is a Commerical office buildinglocated in Downtown Manhattan, New York City.",
-    "category": "Residential",
+    "description": "40 Fulton Street is a Commerical office building located in Downtown Manhattan, New York City.",
+    "descriptionHtml": "40 Fulton Street is a Commerical office building located in Downtown Manhattan, New York City.",
+    "category": "Commercial",
     "price": {
       "amount": 30,
       "currency": "diamonds"
@@ -908,13 +1078,13 @@
     "minVersion": "Any",
     "author": "Kingofatl",
     "authorId": "1199097",
-    "uploadDate": "27 Nov 2026, 18:43",
-    "version": "2",
-    "downloads": 1797,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "3",
+    "downloads": 1899,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 12
+      "count": 15
     }
   },
   {
@@ -944,11 +1114,11 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2136,
+    "downloads": 2204,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 13
+      "count": 14
     }
   },
   {
@@ -978,7 +1148,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2399,
+    "downloads": 2506,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1012,11 +1182,11 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 3127,
+    "downloads": 3222,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 12
+      "count": 13
     }
   },
   {
@@ -1046,7 +1216,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 3799,
+    "downloads": 3908,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1080,7 +1250,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 889,
+    "downloads": 924,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1114,7 +1284,7 @@
     "authorId": "1021137",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 992,
+    "downloads": 1031,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1148,11 +1318,11 @@
     "authorId": "1827738",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 1001,
+    "downloads": 1031,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 5
+      "count": 6
     }
   },
   {
@@ -1182,7 +1352,7 @@
     "authorId": "1019836",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 439,
+    "downloads": 459,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1216,11 +1386,11 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 787,
+    "downloads": 806,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 3
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 4
     }
   },
   {
@@ -1250,7 +1420,7 @@
     "authorId": "2227444",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 528,
+    "downloads": 548,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1284,7 +1454,7 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 964,
+    "downloads": 1031,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1318,11 +1488,11 @@
     "authorId": "315683",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 1663,
+    "downloads": 1722,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 8
+      "count": 10
     }
   },
   {
@@ -1352,7 +1522,7 @@
     "authorId": "1241937",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 372,
+    "downloads": 405,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1386,7 +1556,7 @@
     "authorId": "1169481",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 4476,
+    "downloads": 4691,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1420,7 +1590,7 @@
     "authorId": "531460",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 1615,
+    "downloads": 1689,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1454,7 +1624,7 @@
     "authorId": "682550",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 1132,
+    "downloads": 1170,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1488,7 +1658,7 @@
     "authorId": "2039132",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "3",
-    "downloads": 540,
+    "downloads": 552,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1522,7 +1692,7 @@
     "authorId": "2039132",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "4",
-    "downloads": 333,
+    "downloads": 342,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1556,7 +1726,7 @@
     "authorId": "862856",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 779,
+    "downloads": 792,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1590,11 +1760,11 @@
     "authorId": "1931483",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 1988,
+    "downloads": 2034,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 8
+      "count": 9
     }
   },
   {
@@ -1624,7 +1794,7 @@
     "authorId": "1283101",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "7",
-    "downloads": 952,
+    "downloads": 977,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1658,7 +1828,7 @@
     "authorId": "1083156",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 3965,
+    "downloads": 4101,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1692,7 +1862,7 @@
     "authorId": "816803",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 1276,
+    "downloads": 1299,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1726,7 +1896,7 @@
     "authorId": "2060627",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 6616,
+    "downloads": 6820,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1760,7 +1930,7 @@
     "authorId": "1019836",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 6047,
+    "downloads": 6282,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1794,7 +1964,7 @@
     "authorId": "2220262",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "2",
-    "downloads": 3195,
+    "downloads": 3265,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1964,7 +2134,7 @@
     "authorId": "2050504",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "3",
-    "downloads": 861,
+    "downloads": 884,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1998,7 +2168,7 @@
     "authorId": "1961019",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 3236,
+    "downloads": 3321,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2032,7 +2202,7 @@
     "authorId": "2050504",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 1260,
+    "downloads": 1280,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2066,7 +2236,7 @@
     "authorId": "1021137",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "2",
-    "downloads": 2203,
+    "downloads": 2224,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2100,7 +2270,7 @@
     "authorId": "490090",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "7",
-    "downloads": 3135,
+    "downloads": 3190,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2236,7 +2406,7 @@
     "authorId": "1306769",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 1956,
+    "downloads": 2013,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2304,11 +2474,11 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 1044,
+    "downloads": 1080,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 8
+      "count": 9
     }
   },
   {
@@ -2508,7 +2678,7 @@
     "authorId": "2198378",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "10",
-    "downloads": 1336,
+    "downloads": 1361,
     "rating": {
       "score": 2,
       "label": "NEGATIVE",
@@ -3086,7 +3256,7 @@
     "authorId": "1102712",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "15",
-    "downloads": 924,
+    "downloads": 930,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -3528,7 +3698,7 @@
     "authorId": "1102712",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "19",
-    "downloads": 2223,
+    "downloads": 2271,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -3834,7 +4004,7 @@
     "authorId": "661822",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "5",
-    "downloads": 2114,
+    "downloads": 2131,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -4038,11 +4208,11 @@
     "authorId": "1894841",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "7",
-    "downloads": 1938,
+    "downloads": 1969,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 6
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 7
     }
   },
   {
@@ -4786,7 +4956,7 @@
     "authorId": "343527",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "9",
-    "downloads": 1126,
+    "downloads": 1134,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -4799,8 +4969,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:14938",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=QAB4XuRzS3FTnLeYaiCzPNoKHY2zzyRO",
-    "description": "Common in the outskirts of Balkan cities, this version was created for those who love Balkan houses and wanted to see them in the game; it was created with the help of AI, I used a lot of textures.",
-    "descriptionHtml": "Common in the outskirts of Balkan cities, this version was created for those who love Balkan houses and wanted to see them in the game; it was created with the help of AI, I used a lot of textures.",
+    "description": "Common in the outskirts of Balkan cities, this version was created for those who love Balkan houses and wanted to see them in the game, Thank you so much for the thousand downloads! As a token of my appreciation, I've added nighttime animation to all the houses.",
+    "descriptionHtml": "Common in the outskirts of Balkan cities, this version was created for those who love Balkan houses and wanted to see them in the game, Thank you so much for the thousand downloads! As a token of my appreciation, I've added nighttime animation to all the houses.",
     "category": "Packs",
     "price": {
       "amount": 30,
@@ -4812,19 +4982,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "1.77MB",
-      "bytes": 1855980
+      "raw": "1.54MB",
+      "bytes": 1614807
     },
     "minVersion": "1.12.89",
     "author": "Cifraent",
     "authorId": "1102712",
-    "uploadDate": "6 Nov 2026, 16:37",
-    "version": "5",
-    "downloads": 900,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "7",
+    "downloads": 1118,
     "rating": {
-      "score": 3,
-      "label": "MIXED",
-      "count": 20
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 24
     }
   },
   {
@@ -5296,7 +5466,7 @@
     "authorId": "171359",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 2551,
+    "downloads": 2588,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -7573,11 +7743,11 @@
     "authorId": "587116",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 11630,
+    "downloads": 11917,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 45
+      "count": 47
     }
   },
   {
@@ -8355,7 +8525,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 6794,
+    "downloads": 6869,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -9069,7 +9239,7 @@
     "authorId": "626674",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "14",
-    "downloads": 10366,
+    "downloads": 10499,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -11224,8 +11394,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:14336",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=eG0Fb8iqporotRTNif0w4Awoq27qNiHc",
-    "description": "Update: Fixed the bug where vehicles would appear in the toolbar. Please buy a bus in the garage.Hefei bus package, including 7 buses: Hefei main line bus. Hefei brown bus. Feixi main line bus. City hydrogen bus. Jinqiao special line bus. Hefei classic bus. Lu Pangpang bus. They all have night views and support the new transportation system. Hope you like it.",
-    "descriptionHtml": "Update: Fixed the bug where vehicles would appear in the toolbar. Please buy a bus in the garage.Hefei bus package, including 7 buses: Hefei main line bus. Hefei brown bus. Feixi main line bus. City hydrogen bus. Jinqiao special line bus. Hefei classic bus. Lu Pangpang bus. They all have night views and support the new transportation system. Hope you like it.",
+    "description": "Hefei buses have received an update, now including diagonal textures. The plugin includes a total of 7 buses from Hefei Bus Company and Feixi Bus Company, supports the new traffic system, and includes night scenes and diagonal textures. Hope you like it.",
+    "descriptionHtml": "Hefei buses have received an update, now including diagonal textures. <br>\n<br>\nThe plugin includes a total of 7 buses from Hefei Bus Company and Feixi Bus Company, supports the new traffic system, and includes night scenes and diagonal textures. <br>\n<br>\nHope you like it.",
     "category": "Transport",
     "price": {
       "amount": 30,
@@ -11237,19 +11407,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "214.84KB",
-      "bytes": 219996
+      "raw": "255.01KB",
+      "bytes": 261130
     },
     "minVersion": "1.12.65",
     "author": "CN-Shuiyangsanshi",
     "authorId": "425553",
-    "uploadDate": "24 Aug 2026, 10:36",
-    "version": "7",
-    "downloads": 6501,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "9",
+    "downloads": 11092,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 33
+      "count": 46
     }
   },
   {
@@ -13285,7 +13455,7 @@
     "authorId": "149434",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 4998,
+    "downloads": 5041,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -14611,7 +14781,7 @@
     "authorId": "1981212",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "14",
-    "downloads": 2616,
+    "downloads": 2642,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -14883,7 +15053,7 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 4437,
+    "downloads": 4451,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -15223,11 +15393,11 @@
     "authorId": "1117299",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 13423,
+    "downloads": 13601,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 33
+      "count": 34
     }
   },
   {
@@ -15529,7 +15699,7 @@
     "authorId": "149434",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "4",
-    "downloads": 5695,
+    "downloads": 5740,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -15937,11 +16107,11 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "26",
-    "downloads": 9244,
+    "downloads": 9299,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 74
+      "count": 75
     }
   },
   {
@@ -16311,7 +16481,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 26003,
+    "downloads": 26194,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -16447,7 +16617,7 @@
     "authorId": "1241937",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "14",
-    "downloads": 2298,
+    "downloads": 2303,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -16753,7 +16923,7 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 4330,
+    "downloads": 4349,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -17093,7 +17263,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "16",
-    "downloads": 7876,
+    "downloads": 7942,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -19405,7 +19575,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "17",
-    "downloads": 17674,
+    "downloads": 17764,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -20867,7 +21037,7 @@
     "authorId": "1117299",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 17157,
+    "downloads": 17220,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -20901,7 +21071,7 @@
     "authorId": "1117299",
     "uploadDate": "23 Nov 2026, 20:54",
     "version": "3",
-    "downloads": 14321,
+    "downloads": 14383,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -21016,8 +21186,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:13623",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=KW2aKBZuiBUQa0ursH4fJRK8OArgob4n",
-    "description": "ITB/Bandung Institute of Technology is the most prestigious campus for engineering in Indonesia. This one is the campus in Ganesha, Bandung This plugin will consist of the entire campus as a pack In the future UPDATE -Labtek V-VII is now fully modular What's in here?: -Labtek V-VII >Fully modular, make all sort of shapes >Classes and laboratories, 4500 students each. >3x3 per piece >Rotational aware >Huge High/Low ed influence -Aula Barat/Timur >Multifunctional building for students activities. >4x4 >Rotational aware >Huge education and culture influence No night animation (yet) ITB has accepted me :D",
-    "descriptionHtml": "ITB/Bandung Institute of Technology is the most prestigious campus for engineering in Indonesia.<br>\nThis one is the campus in Ganesha, Bandung<br>\n<br>\nThis plugin will consist of the entire campus as a pack<br>\nIn the future<br>\n<br>\nUPDATE<br>\n-Labtek V-VII is now fully modular<br>\n<br>\nWhat's in here?:<br>\n-Labtek V-VII <br>\n&gt;Fully modular, make all sort of shapes <br>\n&gt;Classes and laboratories, 4500 students each.<br>\n&gt;3x3 per piece<br>\n&gt;Rotational aware<br>\n&gt;Huge High/Low ed influence <br>\n<br>\n-Aula Barat/Timur <br>\n&gt;Multifunctional building for students activities.<br>\n&gt;4x4<br>\n&gt;Rotational aware<br>\n&gt;Huge education and culture influence <br>\n<br>\nNo night animation (yet)<br>\n<br>\n<br>\n<br>\nITB has accepted me :D",
+    "description": "ITB/Bandung Institute of Technology is the most prestigious campus for engineering in Indonesia. This one is the campus in Ganesha, Bandung This plugin will consist of the entire campus as a pack In the future UPDATE -Labtek V-VII is now fully modular What's in here?: -Labtek V-VII >Fully modular, make all sort of shapes >Classes and laboratories, 4500 students each. >3x3 per piece >Rotational aware >Huge High/Low ed influence -Aula Barat/Timur >Multifunctional building for students activities. >4x4 >Rotational aware >Huge education and culture influence No night animation (yet) Keywords: University, Campus, Institute, Bandung",
+    "descriptionHtml": "ITB/Bandung Institute of Technology is the most prestigious campus for engineering in Indonesia.<br>\nThis one is the campus in Ganesha, Bandung<br>\n<br>\nThis plugin will consist of the entire campus as a pack<br>\nIn the future<br>\n<br>\nUPDATE<br>\n-Labtek V-VII is now fully modular<br>\n<br>\nWhat's in here?:<br>\n-Labtek V-VII <br>\n&gt;Fully modular, make all sort of shapes <br>\n&gt;Classes and laboratories, 4500 students each.<br>\n&gt;3x3 per piece<br>\n&gt;Rotational aware<br>\n&gt;Huge High/Low ed influence <br>\n<br>\n-Aula Barat/Timur <br>\n&gt;Multifunctional building for students activities.<br>\n&gt;4x4<br>\n&gt;Rotational aware<br>\n&gt;Huge education and culture influence <br>\n<br>\nNo night animation (yet)<br>\n<br>\n<br>\n<br>\nKeywords: University, Campus, Institute, Bandung",
     "category": "Service (Police, Health Care, Education,...)",
     "price": {
       "amount": 30,
@@ -21035,13 +21205,13 @@
     "minVersion": "Any",
     "author": "Lukasbeenhere",
     "authorId": "152193",
-    "uploadDate": "13 Jun 2026, 05:41",
-    "version": "7",
-    "downloads": 17842,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "8",
+    "downloads": 23289,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 62
+      "count": 70
     }
   },
   {
@@ -21853,11 +22023,11 @@
     "authorId": "1019836",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "5",
-    "downloads": 15121,
+    "downloads": 15213,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 64
+      "count": 65
     }
   },
   {
@@ -22601,11 +22771,11 @@
     "authorId": "1019836",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 25958,
+    "downloads": 26110,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 139
+      "count": 141
     }
   },
   {
@@ -23077,11 +23247,11 @@
     "authorId": "15",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "15",
-    "downloads": 995027,
+    "downloads": 995156,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 5325
+      "count": 5327
     }
   },
   {
@@ -25435,8 +25605,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:13837",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=tcQQySAk9fgaqN6N2FHBiiLrfdbkUohW",
-    "description": "Hi I'm Ayukucing and I'm back with another plugin. This plugin adds 6 buildings. 1x1 and 2x2 for each of the three primary servcies in the game. They all have a influence of 25, 50 and cost 2500 & 5000 respectively on their size. I hope you like it!",
-    "descriptionHtml": "Hi I'm Ayukucing and I'm back with another plugin.<br>\nThis plugin adds 6 buildings.<br>\n1x1 and 2x2 for each of the three primary servcies in the game.<br>\nThey all have a influence of 25, 50 and cost 2500 &amp; 5000 respectively on their size.<br>\n<br>\nI hope you like it!",
+    "description": "Hi I'm Ayukucing and I'm back with another plugin. This plugin adds 6 buildings. 1x1 and 2x2 for each of the three primary servcies in the game. They all have a influence of 25, 50 and cost 2500 & 5000 respectively on their size. Changelog :- •Added capacity to medic related buildings. I hope you like it!",
+    "descriptionHtml": "Hi I'm Ayukucing and I'm back with another plugin.<br>\nThis plugin adds 6 buildings.<br>\n1x1 and 2x2 for each of the three primary servcies in the game.<br>\nThey all have a influence of 25, 50 and cost 2500 &amp; 5000 respectively on their size.<br>\n<br>\nChangelog :- <br>\n•Added capacity to medic related buildings. <br>\n<br>\nI hope you like it!",
     "category": "Packs",
     "price": {
       "amount": 30,
@@ -25448,19 +25618,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "26.2KB",
-      "bytes": 26829
+      "raw": "26.54KB",
+      "bytes": 27177
     },
     "minVersion": "Any",
     "author": "AyuKucing",
     "authorId": "668518",
-    "uploadDate": "13 May 2026, 18:29",
-    "version": "2",
-    "downloads": 3868,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "5",
+    "downloads": 6051,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 22
+      "count": 39
     }
   },
   {
@@ -27326,11 +27496,11 @@
     "authorId": "227382",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "22",
-    "downloads": 87361,
+    "downloads": 87416,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 347
+      "count": 348
     }
   },
   {
@@ -46738,7 +46908,7 @@
     "authorId": "1873054",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "3",
-    "downloads": 8787,
+    "downloads": 8800,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -47601,8 +47771,8 @@
     "url": "https://forum.theotown.com/plugins/list?term=:11560",
     "certified": false,
     "previewImage": "https://data.theotown.com/get.php?t=pf&name=bifAQkbyoPYKbFlu1eAtLnrYD9ZrQ7Dw",
-    "description": "️Good afternoon everyone👋🏻❄️ I present to you the plugin: \"Ostrovsk Winter Transport\"❄️☃️ It contains snow removal vehicles that may be driving in your area. It's small, yes. But what you have😁❄️ From the new - Changed the speed of the GS-4 and ROST trams 🚚❄️❄️❄️❄️❄️🚛❄️❄️❄️❄️❄️❄️🚜🚚 All have night animation and drive with traffic🥷 Trams GS-4 (KRTTZ) and ROST, are in the Depot (Where all my other trams are) Wheeled transport in the \"Winter\" section. Made in the form of a Decorated Parking Trucks (Not quite even, but as I could). Therefore, you can also use it as a decor. They spawn and drive, performing the function of clearing roads from ice (Except for trams, they just drive along the route you choose)❄️☃️☃️❄️",
-    "descriptionHtml": "️Good afternoon everyone👋🏻❄️<br>\nI present to you the plugin: \"Ostrovsk Winter Transport\"❄️☃️<br>\nIt contains snow removal vehicles that may be driving in your area. It's small, yes. But what you have😁❄️<br>\n<br>\nFrom the new - Changed the speed of the GS-4 and ROST trams<br>\n🚚❄️❄️❄️❄️❄️🚛❄️❄️❄️❄️❄️❄️🚜🚚<br>\n<br>\nAll have night animation and drive with traffic🥷<br>\n<br>\nTrams GS-4 (KRTTZ) and ROST, are in the Depot (Where all my other trams are)<br>\nWheeled transport in the \"Winter\" section. Made in the form of a Decorated Parking Trucks (Not quite even, but as I could). Therefore, you can also use it as a decor. They spawn and drive, performing the function of clearing roads from ice (Except for trams, they just drive along the route you choose)❄️☃️☃️❄️",
+    "description": "️❄️ **Ostrovsk Winter Transport — Major Update!** 🚜 A major expansion of the winter fleet is here! This update brings 26 new snow removal vehicle variants, including trucks, tractors and specialized municipal vehicles. --- 🚜 New Snow Removal Vehicles: > 1. GAZ C41R13 > 2. KamAZ 43253 > 3. KamAZ 43253, Extended > 4. MAZ 555102, Brown > 5. MAZ 555102, White > 6. Mercedes-Benz Unimog > 7. OstAZ 1101 \"Chistik\" > 8. ZiL 130, Faded Blue > 9. ZiL 130, Swamp Green > 10. ZiL 130, Yellow > 11. KamAZ 65115 LV > 12. GAZ C41R13, Dark Gray > 13. Pixya \"Off-Road\" > 14. GAZ 3302 > 15. Ural NEXT 4320 > 16. GAZ 3302, Dark Gray > 17. Mercedes-Benz Atego 1823, Short > 18. Mercedes-Benz Atego 1823, Short, Orange > 19. Iveco Daily > 20. MTZ-82, Yellow > 21. KamAZ, Olive Green > 22. KamAZ 65115 LV, Alternative Version > 23. MAN TGS > 24. Ford F650, Red > 25. Ford F650, White > 26. ZiL 130, Faded Blue, Alternative Version --- 🛣️ Road Deco: > All 37 new vehicle variants are also available as Road Deco! > Place them on your roads using the Near Side and Far Side categories. --- > 🌃 Night animations and flashing beacons > 🚜 26 new snow removal vehicle variants > 🛣️ 37 new Road Deco versions Want to see screenshots and more details? Join our Discord server! 🔗 https://discord.gg/Qq8Atdm94c Ostrovsk 🥷🏻⚡❄️☃️☃️❄️",
+    "descriptionHtml": "️❄️ **Ostrovsk Winter Transport — Major Update!** 🚜<br>\n<br>\nA major expansion of the winter fleet is here! This update brings 26 new snow removal vehicle variants, including trucks, tractors and specialized municipal vehicles.<br>\n<br>\n---<br>\n<br>\n🚜 New Snow Removal Vehicles:<br>\n<br>\n&gt; 1. GAZ C41R13<br>\n&gt; 2. KamAZ 43253<br>\n&gt; 3. KamAZ 43253, Extended<br>\n&gt; 4. MAZ 555102, Brown<br>\n&gt; 5. MAZ 555102, White<br>\n&gt; 6. Mercedes-Benz Unimog<br>\n&gt; 7. OstAZ 1101 \"Chistik\"<br>\n&gt; 8. ZiL 130, Faded Blue<br>\n&gt; 9. ZiL 130, Swamp Green<br>\n&gt; 10. ZiL 130, Yellow<br>\n&gt; 11. KamAZ 65115 LV<br>\n&gt; 12. GAZ C41R13, Dark Gray<br>\n&gt; 13. Pixya \"Off-Road\"<br>\n&gt; 14. GAZ 3302<br>\n&gt; 15. Ural NEXT 4320<br>\n&gt; 16. GAZ 3302, Dark Gray<br>\n&gt; 17. Mercedes-Benz Atego 1823, Short<br>\n&gt; 18. Mercedes-Benz Atego 1823, Short, Orange<br>\n&gt; 19. Iveco Daily<br>\n&gt; 20. MTZ-82, Yellow<br>\n&gt; 21. KamAZ, Olive Green<br>\n&gt; 22. KamAZ 65115 LV, Alternative Version<br>\n&gt; 23. MAN TGS<br>\n&gt; 24. Ford F650, Red<br>\n&gt; 25. Ford F650, White<br>\n&gt; 26. ZiL 130, Faded Blue, Alternative Version<br>\n---<br>\n🛣️ Road Deco:<br>\n&gt; All 37 new vehicle variants are also available as Road Deco!<br>\n&gt; Place them on your roads using the Near Side and Far Side categories.<br>\n---<br>\n<br>\n&gt; 🌃 Night animations and flashing beacons<br>\n&gt; 🚜 26 new snow removal vehicle variants<br>\n&gt; 🛣️ 37 new Road Deco versions<br>\n<br>\nWant to see screenshots and more details? Join our Discord server!<br>\n<br>\n🔗 https://discord.gg/Qq8Atdm94c<br>\n<br>\nOstrovsk 🥷🏻⚡❄️☃️☃️❄️",
     "category": "Transport",
     "price": {
       "amount": 30,
@@ -47614,19 +47784,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "56.54KB",
-      "bytes": 57897
+      "raw": "303.27KB",
+      "bytes": 310548
     },
     "minVersion": "Any",
     "author": "Ostrovsk",
     "authorId": "601724",
-    "uploadDate": "23 Jan 2026, 17:58",
-    "version": "15",
-    "downloads": 10661,
+    "uploadDate": "11 Dec 2026, 02:22",
+    "version": "18",
+    "downloads": 13731,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 64
+      "count": 69
     }
   },
   {
@@ -67645,7 +67815,7 @@
     "authorId": "1021137",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "7",
-    "downloads": 10945,
+    "downloads": 10983,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -120847,7 +121017,7 @@
     "authorId": "11169",
     "uploadDate": "20 Nov 2026, 17:35",
     "version": "8",
-    "downloads": 17529,
+    "downloads": 17541,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
