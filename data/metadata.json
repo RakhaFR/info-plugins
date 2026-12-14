@@ -1,8 +1,8 @@
 {
-  "scrapeDate": "2026-12-13T15:52:37.413Z",
+  "scrapeDate": "2026-12-14T00:35:41.090Z",
   "totalPlugins": 5214,
-  "totalPages": 3,
-  "totalDownloads": 431260592,
+  "totalPages": 5,
+  "totalDownloads": 431264087,
   "certifiedCreators": 584,
   "categoryStats": {
     "Transport": 275,
@@ -37,6 +37,5 @@
     "VERY NEGATIVE": 2,
     "NEGATIVE": 40
   },
-  "source": "https://forum.theotown.com/plugins/list",
-  "lastVerified": "2026-12-13T16:05:46.389Z"
+  "source": "https://forum.theotown.com/plugins/list"
 }
