@@ -1,10 +1,11 @@
 {
-  "scrapeDate": "2026-12-16T19:20:04.270Z",
-  "totalPlugins": 5227,
+  "scrapeDate": "2026-12-17T15:40:10.861Z",
+  "totalPlugins": 5228,
   "totalPages": 5,
-  "totalDownloads": 431289798,
+  "totalDownloads": 431298688,
   "certifiedCreators": 590,
   "categoryStats": {
+    "Tools": 40,
     "Commercial": 1224,
     "Parks, Sports and Management": 367,
     "Terrain": 56,
@@ -17,7 +18,6 @@
     "Decorations": 445,
     "Themes": 16,
     "Award and Special": 403,
-    "Tools": 39,
     "Other": 214,
     "Road decoration": 65,
     "Heightmaps": 5,
@@ -31,7 +31,7 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "VERY POSITIVE": 2215,
+    "VERY POSITIVE": 2216,
     "POSITIVE": 2655,
     "MIXED": 310,
     "VERY NEGATIVE": 2,
