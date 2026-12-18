@@ -1,8 +1,8 @@
 {
-  "scrapeDate": "2026-12-17T15:40:10.861Z",
+  "scrapeDate": "2026-12-18T15:38:56.219Z",
   "totalPlugins": 5228,
   "totalPages": 5,
-  "totalDownloads": 431298688,
+  "totalDownloads": 431308218,
   "certifiedCreators": 590,
   "categoryStats": {
     "Tools": 40,
@@ -31,8 +31,8 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "VERY POSITIVE": 2216,
     "POSITIVE": 2655,
+    "VERY POSITIVE": 2216,
     "MIXED": 310,
     "VERY NEGATIVE": 2,
     "NEGATIVE": 40
