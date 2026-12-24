@@ -1,8 +1,8 @@
 {
-  "scrapeDate": "2026-12-23T16:21:00.924Z",
+  "scrapeDate": "2026-12-24T16:11:10.651Z",
   "totalPlugins": 5235,
   "totalPages": 5,
-  "totalDownloads": 431357811,
+  "totalDownloads": 431366825,
   "certifiedCreators": 591,
   "categoryStats": {
     "Packs": 310,
@@ -31,10 +31,10 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "VERY NEGATIVE": 3,
-    "VERY POSITIVE": 2221,
-    "POSITIVE": 2654,
-    "MIXED": 311,
+    "VERY POSITIVE": 2219,
+    "MIXED": 312,
+    "POSITIVE": 2657,
+    "VERY NEGATIVE": 2,
     "NEGATIVE": 40
   },
   "source": "https://forum.theotown.com/plugins/list"

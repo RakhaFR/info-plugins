@@ -26,11 +26,11 @@
     "authorId": "2039132",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "2",
-    "downloads": 15,
+    "downloads": 105,
     "rating": {
-      "score": null,
-      "label": null,
-      "count": 0
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 2
     }
   },
   {
@@ -60,11 +60,11 @@
     "authorId": "1117299",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 60,
+    "downloads": 490,
     "rating": {
-      "score": 1.5,
-      "label": "VERY NEGATIVE",
-      "count": 1
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 11
     }
   },
   {
@@ -94,11 +94,11 @@
     "authorId": "2218025",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 15,
+    "downloads": 146,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 1
+      "count": 3
     }
   },
   {
@@ -128,11 +128,11 @@
     "authorId": "1019836",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 59,
+    "downloads": 577,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 2
+      "count": 5
     }
   },
   {
@@ -162,11 +162,11 @@
     "authorId": "1776274",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 61,
+    "downloads": 558,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 1
+      "score": 3,
+      "label": "MIXED",
+      "count": 7
     }
   },
   {
@@ -196,11 +196,11 @@
     "authorId": "797723",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 23,
+    "downloads": 297,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 1
+      "count": 2
     }
   },
   {
@@ -230,11 +230,11 @@
     "authorId": "1283101",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 26,
+    "downloads": 550,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 2
+      "count": 13
     }
   },
   {
@@ -264,11 +264,11 @@
     "authorId": "1019836",
     "uploadDate": "17 Dec 2026, 15:39",
     "version": "4",
-    "downloads": 3566,
+    "downloads": 3797,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 49
+      "count": 53
     }
   },
   {
@@ -298,7 +298,7 @@
     "authorId": "862856",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2009,
+    "downloads": 2104,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -332,11 +332,11 @@
     "authorId": "1961019",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 5000,
+    "downloads": 5433,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 25
+      "count": 26
     }
   },
   {
@@ -366,7 +366,7 @@
     "authorId": "797723",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 850,
+    "downloads": 897,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -400,11 +400,11 @@
     "authorId": "1143147",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 1399,
+    "downloads": 1460,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 19
+      "count": 20
     }
   },
   {
@@ -434,7 +434,7 @@
     "authorId": "797723",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "3",
-    "downloads": 2044,
+    "downloads": 2151,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -468,11 +468,11 @@
     "authorId": "2148771",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 4351,
+    "downloads": 4805,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 44
+      "count": 46
     }
   },
   {
@@ -502,7 +502,7 @@
     "authorId": "2218025",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "4",
-    "downloads": 1740,
+    "downloads": 1837,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -536,7 +536,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2708,
+    "downloads": 2887,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -570,7 +570,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 1563,
+    "downloads": 1631,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -604,11 +604,11 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2114,
+    "downloads": 2217,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 19
+      "count": 20
     }
   },
   {
@@ -638,7 +638,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2351,
+    "downloads": 2471,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -672,11 +672,11 @@
     "authorId": "2739",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "4",
-    "downloads": 1235,
+    "downloads": 1292,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 11
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 12
     }
   },
   {
@@ -706,11 +706,11 @@
     "authorId": "1117299",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "3",
-    "downloads": 1989,
+    "downloads": 2074,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 18
+      "count": 19
     }
   },
   {
@@ -740,11 +740,11 @@
     "authorId": "1019836",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 2411,
+    "downloads": 2494,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 9
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 10
     }
   },
   {
@@ -774,7 +774,7 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 2180,
+    "downloads": 2243,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -808,7 +808,7 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 1805,
+    "downloads": 1857,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -842,7 +842,7 @@
     "authorId": "2039132",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "3",
-    "downloads": 460,
+    "downloads": 476,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -876,7 +876,7 @@
     "authorId": "682550",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "4",
-    "downloads": 944,
+    "downloads": 968,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -910,11 +910,11 @@
     "authorId": "1252908",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 3102,
+    "downloads": 3233,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 20
+      "count": 21
     }
   },
   {
@@ -944,7 +944,7 @@
     "authorId": "2198378",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 1217,
+    "downloads": 1251,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -978,7 +978,7 @@
     "authorId": "952975",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 2061,
+    "downloads": 2096,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1012,7 +1012,7 @@
     "authorId": "682550",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 1030,
+    "downloads": 1051,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1046,7 +1046,7 @@
     "authorId": "1019836",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 5098,
+    "downloads": 5224,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1080,7 +1080,7 @@
     "authorId": "171359",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 2378,
+    "downloads": 2456,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1114,7 +1114,7 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 7417,
+    "downloads": 7595,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1148,7 +1148,7 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 899,
+    "downloads": 921,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1182,7 +1182,7 @@
     "authorId": "2178541",
     "uploadDate": "3 Dec 2026, 11:01",
     "version": "6",
-    "downloads": 1465,
+    "downloads": 1487,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1216,7 +1216,7 @@
     "authorId": "2218025",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 3388,
+    "downloads": 3461,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1250,7 +1250,7 @@
     "authorId": "682550",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 1836,
+    "downloads": 1874,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1284,7 +1284,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 154,
+    "downloads": 156,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -1318,7 +1318,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 260,
+    "downloads": 266,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1352,7 +1352,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 199,
+    "downloads": 202,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -1386,7 +1386,7 @@
     "authorId": "2231435",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "35",
-    "downloads": 1154,
+    "downloads": 1176,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1420,7 +1420,7 @@
     "authorId": "1306769",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 2131,
+    "downloads": 2165,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1454,7 +1454,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 3639,
+    "downloads": 3692,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1488,7 +1488,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 2193,
+    "downloads": 2228,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1522,7 +1522,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 2191,
+    "downloads": 2231,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1556,7 +1556,7 @@
     "authorId": "2231435",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "5",
-    "downloads": 1264,
+    "downloads": 1284,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1590,7 +1590,7 @@
     "authorId": "1249060",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 3242,
+    "downloads": 3292,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1624,7 +1624,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 763,
+    "downloads": 777,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1658,7 +1658,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "9",
-    "downloads": 3501,
+    "downloads": 3620,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1692,7 +1692,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "8",
-    "downloads": 3066,
+    "downloads": 3116,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1726,7 +1726,7 @@
     "authorId": "1199097",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 3069,
+    "downloads": 3114,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1760,7 +1760,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2869,
+    "downloads": 2920,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1794,11 +1794,11 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "3",
-    "downloads": 2901,
+    "downloads": 2946,
     "rating": {
-      "score": 4.5,
-      "label": "VERY POSITIVE",
-      "count": 18
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 19
     }
   },
   {
@@ -1828,7 +1828,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 2998,
+    "downloads": 3044,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1862,7 +1862,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 3630,
+    "downloads": 3723,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1896,7 +1896,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 4199,
+    "downloads": 4256,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1930,11 +1930,11 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 5159,
+    "downloads": 5235,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 32
+      "count": 33
     }
   },
   {
@@ -1964,7 +1964,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 1187,
+    "downloads": 1211,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1998,7 +1998,7 @@
     "authorId": "1021137",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 1393,
+    "downloads": 1418,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -2032,7 +2032,7 @@
     "authorId": "1827738",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 1397,
+    "downloads": 1414,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2066,7 +2066,7 @@
     "authorId": "1019836",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 687,
+    "downloads": 710,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2100,7 +2100,7 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 1061,
+    "downloads": 1081,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2134,7 +2134,7 @@
     "authorId": "2227444",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 727,
+    "downloads": 733,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2168,7 +2168,7 @@
     "authorId": "862856",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 1580,
+    "downloads": 1595,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2202,7 +2202,7 @@
     "authorId": "315683",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 2352,
+    "downloads": 2383,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2236,7 +2236,7 @@
     "authorId": "1241937",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 698,
+    "downloads": 709,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -2270,7 +2270,7 @@
     "authorId": "1169481",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 6506,
+    "downloads": 6594,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -2304,11 +2304,11 @@
     "authorId": "531460",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "2",
-    "downloads": 2449,
+    "downloads": 2492,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 7
+      "count": 8
     }
   },
   {
@@ -2474,11 +2474,11 @@
     "authorId": "1931483",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "2",
-    "downloads": 2681,
+    "downloads": 2715,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 11
+      "count": 12
     }
   },
   {
@@ -3120,7 +3120,7 @@
     "authorId": "1306769",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 2632,
+    "downloads": 2664,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -3188,7 +3188,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 1452,
+    "downloads": 1463,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -3392,11 +3392,11 @@
     "authorId": "2198378",
     "uploadDate": "24 Nov 2026, 19:58",
     "version": "10",
-    "downloads": 1646,
+    "downloads": 1662,
     "rating": {
       "score": 2,
       "label": "NEGATIVE",
-      "count": 28
+      "count": 29
     }
   },
   {
@@ -3970,7 +3970,7 @@
     "authorId": "1102712",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "15",
-    "downloads": 1022,
+    "downloads": 1029,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -4412,7 +4412,7 @@
     "authorId": "1102712",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "19",
-    "downloads": 2633,
+    "downloads": 2656,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -4922,7 +4922,7 @@
     "authorId": "1894841",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "7",
-    "downloads": 2390,
+    "downloads": 2419,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -5704,7 +5704,7 @@
     "authorId": "1102712",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "7",
-    "downloads": 1554,
+    "downloads": 1568,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -6180,7 +6180,7 @@
     "authorId": "171359",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 3050,
+    "downloads": 3073,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -8457,11 +8457,11 @@
     "authorId": "587116",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 14749,
+    "downloads": 14881,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 56
+      "count": 59
     }
   },
   {
@@ -9239,7 +9239,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 7736,
+    "downloads": 7778,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -9953,7 +9953,7 @@
     "authorId": "626674",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "14",
-    "downloads": 11896,
+    "downloads": 11966,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -11789,11 +11789,11 @@
     "authorId": "1931483",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "7",
-    "downloads": 5673,
+    "downloads": 5762,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 38
+      "count": 39
     }
   },
   {
@@ -12129,11 +12129,11 @@
     "authorId": "425553",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "9",
-    "downloads": 12570,
+    "downloads": 12656,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 49
+      "count": 50
     }
   },
   {
@@ -15495,7 +15495,7 @@
     "authorId": "1981212",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "14",
-    "downloads": 2905,
+    "downloads": 2916,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -15767,7 +15767,7 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "4",
-    "downloads": 4792,
+    "downloads": 4812,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -16107,7 +16107,7 @@
     "authorId": "1117299",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 15612,
+    "downloads": 15737,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -16821,7 +16821,7 @@
     "authorId": "2060627",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "26",
-    "downloads": 9890,
+    "downloads": 9927,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -17195,7 +17195,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 28541,
+    "downloads": 28696,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -17637,7 +17637,7 @@
     "authorId": "1117299",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "3",
-    "downloads": 4641,
+    "downloads": 4658,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -17977,7 +17977,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "16",
-    "downloads": 8461,
+    "downloads": 8510,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -18283,11 +18283,11 @@
     "authorId": "1019836",
     "uploadDate": "17 Dec 2026, 15:39",
     "version": "17",
-    "downloads": 24382,
+    "downloads": 24500,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 257
+      "count": 259
     }
   },
   {
@@ -20289,7 +20289,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "17",
-    "downloads": 18924,
+    "downloads": 18984,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -21921,7 +21921,7 @@
     "authorId": "152193",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "8",
-    "downloads": 24985,
+    "downloads": 25067,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -22737,7 +22737,7 @@
     "authorId": "1019836",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "5",
-    "downloads": 15971,
+    "downloads": 16016,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -23485,11 +23485,11 @@
     "authorId": "1019836",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "6",
-    "downloads": 27702,
+    "downloads": 27801,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 144
+      "count": 145
     }
   },
   {
@@ -23961,7 +23961,7 @@
     "authorId": "15",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "15",
-    "downloads": 996668,
+    "downloads": 996764,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -26340,7 +26340,7 @@
     "authorId": "668518",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "5",
-    "downloads": 7128,
+    "downloads": 7168,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -28210,7 +28210,7 @@
     "authorId": "227382",
     "uploadDate": "25 Nov 2026, 19:00",
     "version": "22",
-    "downloads": 88460,
+    "downloads": 88527,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -35010,11 +35010,11 @@
     "authorId": "2004065",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "6",
-    "downloads": 7014,
+    "downloads": 7163,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 24
+      "count": 25
     }
   },
   {
@@ -38818,11 +38818,11 @@
     "authorId": "601724",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 5603,
+    "downloads": 6028,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 52
+      "count": 60
     }
   },
   {
@@ -48506,7 +48506,7 @@
     "authorId": "601724",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "18",
-    "downloads": 14696,
+    "downloads": 14746,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
