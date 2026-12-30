@@ -1,5 +1,447 @@
 [
   {
+    "id": "12862",
+    "name": "Letter Heightmaps",
+    "url": "https://forum.theotown.com/plugins/list?term=:12862",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=5Tj8bKETsrUOMnIp8j3lq0PTgAgqPU2A",
+    "description": "The Letter Heightmaps is a plugin that it includes 52 heightmaps (26 heightmaps of 20 heightmaps are islands-variations of letters and the other 10 heightmaps are water-variations of letters) ------------------------------------------------------------------------ About the letters: This plugin includes all over of only capital letter heightmaps such as A, B, C, D, E, F, G, and ... until Z). but this plugin does not use any of small letters (such as a, b, c, d, e, f, g, and ... until z). ------------------------------------------------------------------------ How to use it: -Step 1, Go to the \"New Region\" if you are creating a region, or go to the \"New City\" in the \"Single Cities\" page if you are creating a single city. -Step 2, Click on the map button. -Step 3, Then it loads \"Built-in Seeds\" dialog that you can see all the heightmaps you have it, 52 of them are part of this plugin and these heightmaps are named: -- Letter A (Island) -- Letter A (River) -- Letter B (Island) -- Letter B (River) -- Letter C (Island) -- Letter C (River) -- Letter D (Island) -- Letter D (River) -- Letter E (Island) -- Letter E (River) -- Letter F (Island) -- Letter F (River) and ... until -- Letter Z (Island) -- Letter Z (River) ------------------------------------------------------------------------ If you have question with this plugin, feel free to ask here!",
+    "descriptionHtml": "The Letter Heightmaps is a plugin that it includes 52 heightmaps (26 heightmaps of 20 heightmaps are islands-variations of letters and the other 10 heightmaps are water-variations of letters)<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nAbout the letters:<br>\nThis plugin includes all over of only capital letter heightmaps such as A, B, C, D, E, F, G, and ... until Z). but this plugin does not use any of small letters (such as a, b, c, d, e, f, g, and ... until z). <br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nHow to use it:<br>\n-Step 1, Go to the \"New Region\" if you are creating a region, or go to the \"New City\" in the \"Single Cities\" page if you are creating a single city.<br>\n-Step 2, Click on the map button.<br>\n-Step 3, Then it loads \"Built-in Seeds\" dialog that you can see all the heightmaps you have it, 52 of them are part of this plugin and these heightmaps are named:<br>\n-- Letter A (Island)<br>\n-- Letter A (River)<br>\n-- Letter B (Island)<br>\n-- Letter B (River)<br>\n-- Letter C (Island)<br>\n-- Letter C (River)<br>\n-- Letter D (Island)<br>\n-- Letter D (River)<br>\n-- Letter E (Island)<br>\n-- Letter E (River)<br>\n-- Letter F (Island)<br>\n-- Letter F (River)<br>\nand ... until<br>\n-- Letter Z (Island)<br>\n-- Letter Z (River)<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nIf you have question with this plugin, feel free to ask here!",
+    "category": "Heightmaps",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "186.01KB",
+      "bytes": 190474
+    },
+    "minVersion": "1.12.47",
+    "author": "Armin Hpj",
+    "authorId": "677912",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 178,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15358",
+    "name": "Random Building part 14",
+    "url": "https://forum.theotown.com/plugins/list?term=:15358",
+    "certified": true,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=YhiUXzZ91ivSIdbWvNPHB55JtFNWLPad",
+    "description": "In this 14th series, there are 4 buildings designed in a 1900s style. One of the buildings is inspired by a house found in the Swiss countryside. The plugin type is \"Level 2 Resident.\"",
+    "descriptionHtml": "In this 14th series, there are 4 buildings designed in a 1900s style. One of the buildings is inspired by a house found in the Swiss countryside. The plugin type is \"Level 2 Resident.\"",
+    "category": "Residential",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "37.47KB",
+      "bytes": 38369
+    },
+    "minVersion": "Any",
+    "author": "ITMD2",
+    "authorId": "1143147",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "2",
+    "downloads": 428,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 6
+    }
+  },
+  {
+    "id": "15344",
+    "name": "Tianyue Yunsong Phase I",
+    "url": "https://forum.theotown.com/plugins/list?term=:15344",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=OteyB0zFeIAWTiO5aNfaf1GN9NXfkVi3",
+    "description": "Located in Siming District, Xiamen, Tianyue Yunsong Phase I is the core project of the urban redevelopment in the Jiangjunci area. Developed by ITG Group, the project is divided into three phases. This plugin showcases Phase I, which features three Chinese-style luxury high-rise towers reaching a maximum height of approximately 150 meters. The plugin includes both isometric and non- isometric variants, complete with rotating frames and night view scenes. Co-authors: Nailong (ysnb123123), SQ286 Thank you for your download!",
+    "descriptionHtml": "Located in Siming District, Xiamen, Tianyue Yunsong Phase I is the core project of the urban redevelopment in the Jiangjunci area. Developed by ITG Group, the project is divided into three phases. This plugin showcases Phase I, which features three Chinese-style luxury high-rise towers reaching a maximum height of approximately 150 meters. The plugin includes both isometric and non- isometric variants, complete with rotating frames and night view scenes.<br>\nCo-authors: Nailong (ysnb123123), SQ286<br>\nThank you for your download!<br>",
+    "category": "Residential",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "236.77KB",
+      "bytes": 242452
+    },
+    "minVersion": "Any",
+    "author": "ysnb123123",
+    "authorId": "2148771",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "4",
+    "downloads": 546,
+    "rating": {
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 8
+    }
+  },
+  {
+    "id": "15362",
+    "name": "Nanchou Xuyu",
+    "url": "https://forum.theotown.com/plugins/list?term=:15362",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=i0PYvI9om6ASrO75WCF82gF3kSnatBmO",
+    "description": "Distant towers stretch across the horizon; Amid the night, the lights reveal Yangzhou.--Yang Pan (Song Dynasty) Nanchou Xuyu | 6×6 | Night view included Hope you like it Welcome to our QQ group: 1136825804",
+    "descriptionHtml": "Distant towers stretch across the horizon;<br>\nAmid the night, the lights reveal Yangzhou.--Yang Pan (Song Dynasty)<br>\n<br>\nNanchou Xuyu | 6×6 | Night view included  Hope you like it<br>\nWelcome to our QQ group: 1136825804",
+    "category": "Commercial",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "539.04KB",
+      "bytes": 551977
+    },
+    "minVersion": "Any",
+    "author": "Ks-GKUN",
+    "authorId": "2142214",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "2",
+    "downloads": 756,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 13
+    }
+  },
+  {
+    "id": "15200",
+    "name": "Urban forest",
+    "url": "https://forum.theotown.com/plugins/list?term=:15200",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=kQjILoGqY6QYgpLa5o6TRs8dXQQxFMG1",
+    "description": "Im daffa from indonesia. This is my fiveth plugin, contains some trees for decorate forest. Im so sorry if my plugin not really good because i still beginner",
+    "descriptionHtml": "Im daffa from indonesia. This is my fiveth plugin, contains some trees for decorate forest.<br>\nIm so sorry if my plugin not really good because i still beginner",
+    "category": "Trees",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "59.04KB",
+      "bytes": 60457
+    },
+    "minVersion": "Any",
+    "author": "Daffaadly",
+    "authorId": "2218025",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "5",
+    "downloads": 82,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15001",
+    "name": "RIP. Trees",
+    "url": "https://forum.theotown.com/plugins/list?term=:15001",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=JSdstg12hYo4HTOSNCFOFf4ReFkm9L3D",
+    "description": "Trees Rest in peace for decorate city and forest",
+    "descriptionHtml": "Trees Rest in peace for decorate city and forest",
+    "category": "Trees",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "7.73KB",
+      "bytes": 7916
+    },
+    "minVersion": "Any",
+    "author": "Daffaadly",
+    "authorId": "2218025",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "5",
+    "downloads": 33,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15363",
+    "name": "Costco(North Taichung Store)",
+    "url": "https://forum.theotown.com/plugins/list?term=:15363",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=Jb26DA9OnQWYuxdNqKHueavLPWtaBjvJ",
+    "description": "=D_N Plan= This time we bring you Costco (North Taichung Store), located at No. 366, Guofu Road, Beitun District, Taichung City. It is the second Costco warehouse store in Taichung. Costco (also known as Kaishike in some Chinese-speaking regions) is an American warehouse-style membership chain supermarket brand, with stores in most countries around the world; it has already opened 14 stores in Taiwan. According to recent news, Taichung City is planning the site for its third Costco. This plugin is a commercial building, with a footprint of 13×13, 7k employees, and a price of 7k. It does not include night views or snow views. We have also provided the gas station attached to it. It is also a commercial building, with a footprint of 5×5, 50 employees, and a building price of 800. It does not include night views or snow views. We welcome you to join the SPE TEAM group chat and discussion forum for friendly and open exchange with us!",
+    "descriptionHtml": "=D_N Plan= <br>\nThis time we bring you Costco (North Taichung Store), located at No. 366, Guofu Road, Beitun District, Taichung City. It is the second Costco warehouse store in Taichung. Costco (also known as Kaishike in some Chinese-speaking regions) is an American warehouse-style membership chain supermarket brand, with stores in most countries around the world; it has already opened 14 stores in Taiwan. According to recent news, Taichung City is planning the site for its third Costco.<br>\nThis plugin is a commercial building, with a footprint of 13×13, 7k employees, and a price of 7k. It does not include night views or snow views. We have also provided the gas station attached to it. It is also a commercial building, with a footprint of 5×5, 50 employees, and a building price of 800. It does not include night views or snow views.<br>\nWe welcome you to join the SPE TEAM group chat and discussion forum for friendly and open exchange with us!<br>",
+    "category": "Commercial",
+    "price": {
+      "amount": 45,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "127.68KB",
+      "bytes": 130744
+    },
+    "minVersion": "1.12.80",
+    "author": "Luyu_Annian",
+    "authorId": "1176101",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "2",
+    "downloads": 245,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 4
+    }
+  },
+  {
+    "id": "15076",
+    "name": "OreUI for TheoTown",
+    "url": "https://forum.theotown.com/plugins/list?term=:15076",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=kMyBTSqpBP9Ea8C3UFgZ0yK1UVqac1Xo",
+    "description": "Bringing a crisp Ore UI–style theme to TheoTown, inspired by the modern interface of a popular sandbox game. Features high-contrast light headers and buttons, dark charcoal panels, and emerald green accents.",
+    "descriptionHtml": "Bringing a crisp Ore UI–style theme to TheoTown, inspired by the modern interface of a popular sandbox game. Features high-contrast light headers and buttons, dark charcoal panels, and emerald green accents.<br>",
+    "category": "Themes",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "22.23KB",
+      "bytes": 22764
+    },
+    "minVersion": "1.13.00",
+    "author": "Akari_Akaza",
+    "authorId": "723614",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "4",
+    "downloads": 19,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15316",
+    "name": "Vietnamese trains",
+    "url": "https://forum.theotown.com/plugins/list?term=:15316",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=Jj1kVdge1FEubZgEgSEJldS5aCjTbxaW",
+    "description": "The Thong Nhat train in Vietnam, arguably the first Vietnamese train to appear in the city, this plugin will fill the gap in the Vietnamese city, the Thong Nhat train, My plugin will be the first plugin for the Vietnamese train theme. Previously, there were no Vietnamese trains on the store, but now it's different, they are now available! If you think my plugin is good, Please give a positive review!, Its spawm station is inspired by Long Bien Station in Vietnam.",
+    "descriptionHtml": "The Thong Nhat train in Vietnam, arguably the first Vietnamese train to appear in the city, this plugin will fill the gap in the Vietnamese city, the Thong Nhat train, My plugin will be the first plugin for the Vietnamese train theme. Previously, there were no Vietnamese trains on the store, but now it's different, they are now available! If you think my plugin is good, Please give a positive review!, Its spawm station is inspired by Long Bien Station in Vietnam.",
+    "category": "Transport",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "14.53KB",
+      "bytes": 14879
+    },
+    "minVersion": "Any",
+    "author": "Toilavipro",
+    "authorId": "2198378",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "4",
+    "downloads": 8,
+    "rating": {
+      "score": 1.5,
+      "label": "VERY NEGATIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15350",
+    "name": "Mexico City Pack-First edition",
+    "url": "https://forum.theotown.com/plugins/list?term=:15350",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=3IB7v22IlDsFVkB7bCdwPQ94DI8qq6Ja",
+    "description": "Hello everyone! I'm really happy to finally share my newest and most ambitious project with you: the Mexico City Package! This is a project I've been looking forward to starting. My goal is to bring as many buildings and skyscrapers from Mexico City as possible, adding more of them through future updates. It's a project that means a lot to me, especially because it represents the capital of my beautiful country, Mexico. For this first release, the package includes four iconic buildings: 1 | Chapultepec Uno 2 | Torre Ejecutiva Pemex 3 | Torre Latinoamericana 4 | Torre Cuarzo I'm really happy with how this project is starting, and I hope you enjoy these first four buildings as much as I enjoyed creating them. Thank you all for your support and for giving me the motivation to keep working on new projects. And there's more to come! A new update is already in the works. Thank you for being part of this journey! -Pisaac",
+    "descriptionHtml": "Hello everyone!<br>\n<br>\nI'm really happy to finally share my newest and most ambitious project with you: the Mexico City Package!<br>\n<br>\nThis is a project I've been looking forward to starting. My goal is to bring as many buildings and skyscrapers from Mexico City as possible, adding more of them through future updates. It's a project that means a lot to me, especially because it represents the capital of my beautiful country, Mexico.<br>\n<br>\nFor this first release, the package includes four iconic buildings:<br>\n<br>\n1 | Chapultepec Uno<br>\n2 | Torre Ejecutiva Pemex<br>\n3 | Torre Latinoamericana<br>\n4 | Torre Cuarzo<br>\n<br>\nI'm really happy with how this project is starting, and I hope you enjoy these first four buildings as much as I enjoyed creating them. Thank you all for your support and for giving me the motivation to keep working on new projects.<br>\n<br>\nAnd there's more to come! A new update is already in the works.<br>\n<br>\nThank you for being part of this journey!<br>\n<br>\n-Pisaac",
+    "category": "Packs",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "678.48KB",
+      "bytes": 694764
+    },
+    "minVersion": "Any",
+    "author": "Pisaac",
+    "authorId": "626674",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 72,
+    "rating": {
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 6
+    }
+  },
+  {
+    "id": "15329",
+    "name": "Shore Cafe",
+    "url": "https://forum.theotown.com/plugins/list?term=:15329",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=QTBx9hGkcCwimGb7FY4EnEw8847heMo7",
+    "description": "A cafeteria near the shoreline. Size: 6x3. Category: award. Having night animation.",
+    "descriptionHtml": "A cafeteria near the shoreline.<br>\nSize: 6x3.<br>\nCategory: award.<br>\nHaving night animation.<br>",
+    "category": "Award and Special",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "54.21KB",
+      "bytes": 55511
+    },
+    "minVersion": "1.12.29",
+    "author": "youkyuu",
+    "authorId": "1019836",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 55,
+    "rating": {
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 5
+    }
+  },
+  {
+    "id": "15385",
+    "name": "More water towers!!!",
+    "url": "https://forum.theotown.com/plugins/list?term=:15385",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=8OrlkWjstiWWQGFnh4mfWJdf2YqjXYZ1",
+    "description": "This plugin will give you some extra options when picking a water tower for your town, different colors and vibes for differnt places and also different sizes. Wow many options!!! Hope you enjoy :D they can all be found on the normal water tab!",
+    "descriptionHtml": "This plugin will give you some extra options when picking a water tower for your town, different colors and vibes for differnt places and also different sizes. Wow many options!!! Hope you enjoy :D they can all be found on the normal water tab!",
+    "category": "Supply (Energy, Water, Waste Disposal)",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "86.04KB",
+      "bytes": 88105
+    },
+    "minVersion": "Any",
+    "author": "EngineerGiraffe",
+    "authorId": "1961019",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "2",
+    "downloads": 20,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
+    "id": "15389",
+    "name": "Aircraft carrier starship Proj",
+    "url": "https://forum.theotown.com/plugins/list?term=:15389",
+    "certified": false,
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=5doyGaWfYjgESbqLyy0maFvNxKTVMirp",
+    "description": "This is my new starship pack. The first two buildings are military buildings 15x15. I created two different plugins but both buildings have the starship. The first has the formation of the starship crew with 4 new military vehicles and the space division flag and 4 buildings in lateral position. The second is preparation terrain for the starship. It has some details with my vehicles, military soldiers and rocket base position. These two buildings cost 2500 and have influence on police and management. The first building has influence on culture and park too, the second has influence on fire department too. They have both monthly price. The third building is always military building 5x5. It costs 950 and has influence on police, management, fire department and has a little influence on hospital but it can't have people. These three military buildings generate 4 military vehicles",
+    "descriptionHtml": "This is my new starship pack.  The first two buildings are military buildings 15x15. I created two different plugins but both buildings have the starship. The first has the formation of the starship crew with 4 new military vehicles and the space division flag and 4 buildings in lateral position. The second is preparation terrain for the starship. It has some details with my vehicles, military soldiers and rocket base position. These two buildings cost 2500 and have influence on police and management. The first building has influence on culture and park too, the second has influence on fire department too. They have both monthly price. The third building is always military building 5x5. It costs 950 and has influence on police, management, fire department and has a little influence on hospital but it can't have people. These three military buildings generate 4 military vehicles",
+    "category": "Military",
+    "price": {
+      "amount": 30,
+      "currency": "diamonds"
+    },
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop (Premium)"
+    ],
+    "size": {
+      "raw": "481.76KB",
+      "bytes": 493322
+    },
+    "minVersion": "Any",
+    "author": "S.S.C.A.F",
+    "authorId": "682550",
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 19,
+    "rating": {
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 1
+    }
+  },
+  {
     "id": "15318",
     "name": "Monferrato Residential Pack 2",
     "url": "https://forum.theotown.com/plugins/list?term=:15318",
@@ -26,7 +468,7 @@
     "authorId": "2039132",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "2",
-    "downloads": 332,
+    "downloads": 365,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -60,7 +502,7 @@
     "authorId": "1117299",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 1623,
+    "downloads": 1769,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -94,7 +536,7 @@
     "authorId": "2218025",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 477,
+    "downloads": 525,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -128,11 +570,11 @@
     "authorId": "1019836",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 1820,
+    "downloads": 1985,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 11
+      "count": 14
     }
   },
   {
@@ -162,7 +604,7 @@
     "authorId": "1776274",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 2018,
+    "downloads": 2239,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -196,7 +638,7 @@
     "authorId": "797723",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 877,
+    "downloads": 948,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -230,7 +672,7 @@
     "authorId": "1283101",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 1857,
+    "downloads": 2017,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -264,11 +706,11 @@
     "authorId": "1019836",
     "uploadDate": "17 Dec 2026, 15:39",
     "version": "4",
-    "downloads": 5017,
+    "downloads": 5219,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 61
+      "count": 62
     }
   },
   {
@@ -298,7 +740,7 @@
     "authorId": "862856",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2720,
+    "downloads": 2831,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -332,11 +774,11 @@
     "authorId": "1961019",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 7095,
+    "downloads": 7388,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 29
+      "count": 30
     }
   },
   {
@@ -366,7 +808,7 @@
     "authorId": "797723",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 1103,
+    "downloads": 1140,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -400,7 +842,7 @@
     "authorId": "1143147",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 1839,
+    "downloads": 1925,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -434,7 +876,7 @@
     "authorId": "797723",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "3",
-    "downloads": 2662,
+    "downloads": 2742,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -468,11 +910,11 @@
     "authorId": "2148771",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "3",
-    "downloads": 6824,
+    "downloads": 7082,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 58
+      "count": 61
     }
   },
   {
@@ -502,11 +944,11 @@
     "authorId": "2218025",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "4",
-    "downloads": 2268,
+    "downloads": 2344,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 19
+      "count": 20
     }
   },
   {
@@ -536,7 +978,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 3713,
+    "downloads": 3825,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -570,7 +1012,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2044,
+    "downloads": 2117,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -604,7 +1046,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 2949,
+    "downloads": 3103,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -638,7 +1080,7 @@
     "authorId": "1199097",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "2",
-    "downloads": 3242,
+    "downloads": 3455,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -672,7 +1114,7 @@
     "authorId": "2739",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "4",
-    "downloads": 1585,
+    "downloads": 1638,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -706,7 +1148,7 @@
     "authorId": "1117299",
     "uploadDate": "15 Dec 2026, 06:12",
     "version": "3",
-    "downloads": 2647,
+    "downloads": 2801,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -740,11 +1182,11 @@
     "authorId": "1019836",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 2938,
+    "downloads": 3028,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 12
+      "count": 13
     }
   },
   {
@@ -774,7 +1216,7 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 2607,
+    "downloads": 2684,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -808,7 +1250,7 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "2",
-    "downloads": 2162,
+    "downloads": 2222,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -842,7 +1284,7 @@
     "authorId": "2039132",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "3",
-    "downloads": 562,
+    "downloads": 596,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -876,7 +1318,7 @@
     "authorId": "682550",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "4",
-    "downloads": 1094,
+    "downloads": 1114,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -910,7 +1352,7 @@
     "authorId": "1252908",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 3852,
+    "downloads": 3969,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -944,7 +1386,7 @@
     "authorId": "2198378",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 1421,
+    "downloads": 1455,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -978,7 +1420,7 @@
     "authorId": "952975",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 2342,
+    "downloads": 2383,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1012,7 +1454,7 @@
     "authorId": "682550",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 1184,
+    "downloads": 1202,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -1046,11 +1488,11 @@
     "authorId": "1019836",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 5844,
+    "downloads": 6032,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 20
+      "count": 21
     }
   },
   {
@@ -1080,7 +1522,7 @@
     "authorId": "171359",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 3155,
+    "downloads": 3274,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1114,7 +1556,7 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "3",
-    "downloads": 8528,
+    "downloads": 8658,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1148,7 +1590,7 @@
     "authorId": "397259",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "2",
-    "downloads": 1071,
+    "downloads": 1092,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1182,7 +1624,7 @@
     "authorId": "2178541",
     "uploadDate": "3 Dec 2026, 11:01",
     "version": "6",
-    "downloads": 1631,
+    "downloads": 1666,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1216,7 +1658,7 @@
     "authorId": "2218025",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 3895,
+    "downloads": 4005,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1250,7 +1692,7 @@
     "authorId": "682550",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "2",
-    "downloads": 2113,
+    "downloads": 2155,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1284,7 +1726,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 176,
+    "downloads": 183,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -1318,7 +1760,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 310,
+    "downloads": 320,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1352,7 +1794,7 @@
     "authorId": "10216",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "3",
-    "downloads": 222,
+    "downloads": 227,
     "rating": {
       "score": 1.5,
       "label": "VERY NEGATIVE",
@@ -1386,7 +1828,7 @@
     "authorId": "2231435",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "35",
-    "downloads": 1324,
+    "downloads": 1354,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1420,7 +1862,7 @@
     "authorId": "1306769",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 2490,
+    "downloads": 2570,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1454,7 +1896,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 3947,
+    "downloads": 4007,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1488,11 +1930,11 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 2391,
+    "downloads": 2417,
     "rating": {
       "score": 3,
       "label": "MIXED",
-      "count": 19
+      "count": 20
     }
   },
   {
@@ -1522,11 +1964,11 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 2412,
+    "downloads": 2453,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 17
+      "count": 18
     }
   },
   {
@@ -1556,7 +1998,7 @@
     "authorId": "2231435",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "5",
-    "downloads": 1397,
+    "downloads": 1416,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1692,7 +2134,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "8",
-    "downloads": 3308,
+    "downloads": 3358,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1726,7 +2168,7 @@
     "authorId": "1199097",
     "uploadDate": "26 Nov 2026, 18:51",
     "version": "2",
-    "downloads": 3388,
+    "downloads": 3445,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1760,7 +2202,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 3179,
+    "downloads": 3237,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1794,7 +2236,7 @@
     "authorId": "1199097",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "3",
-    "downloads": 3279,
+    "downloads": 3344,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1828,7 +2270,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 3287,
+    "downloads": 3336,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1862,7 +2304,7 @@
     "authorId": "1199097",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "2",
-    "downloads": 4142,
+    "downloads": 4224,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -1896,7 +2338,7 @@
     "authorId": "171359",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 4533,
+    "downloads": 4584,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1930,7 +2372,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 5622,
+    "downloads": 5704,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -1964,7 +2406,7 @@
     "authorId": "1776274",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "5",
-    "downloads": 1320,
+    "downloads": 1338,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -3188,7 +3630,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "6",
-    "downloads": 1582,
+    "downloads": 1600,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -4412,7 +4854,7 @@
     "authorId": "1102712",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "19",
-    "downloads": 2773,
+    "downloads": 2787,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -5478,12 +5920,12 @@
     "name": "West Bund Theatre",
     "url": "https://forum.theotown.com/plugins/list?term=:14891",
     "certified": true,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=jsxzJ0tdIe4W2FbiS7hNt5HgI0EjjDYr",
-    "description": "Shanghai, China — The Shanghai office of Danish architectural firm SHL has completed the design of the West Bund Grand Theatre, the first waterfront performance center along Shanghai's West Bund Cultural Corridor. The West Bank Cultural Corridor is located along the Huangpu River in Shanghai, making it one of the fastest-growing areas for art, culture, and commerce in the city. Its goal is to become a world-class waterfront area comparable to Paris's Left Bank and London's South Bank. At the beginning of the 20th century, this area was once a bustling industrial base; The West Bank development strategy under the master planning framework integrates existing and newly constructed buildings within pedestrian-friendly landscape public spaces, creating a vibrant and lively atmosphere. The West Bank covers an area of 9.4 square kilometers and, once its planning objectives are achieved, will become Asia's largest cultural and artistic district. size: 10X8（rectangle plugin） Thank goodness this plugin finally succeeded! It took such a long time because during the coding process, we encountered a game bug. I'm grateful to my Chinese friend Jiuru for helping me come up with a solution to complete the code, although I didn't end up using his plan. I also want to express my gratitude to the reviewers and LOBBY (maybe the same person) for promptly identifying and resolving the bug. There is no night view for now. It will be updated later. Before the night view is updated, the price will be 30 diamonds. And the reason for the bug fixes of the rectangular plugin. Please upgrade to version 1.12.95. H3DY1OG0S.",
-    "descriptionHtml": "Shanghai, China — The Shanghai office of Danish architectural firm SHL has completed the design of the West Bund Grand Theatre, the first waterfront performance center along Shanghai's West Bund Cultural Corridor.<br>\n<br>\nThe West Bank Cultural Corridor is located along the Huangpu River in Shanghai, making it one of the fastest-growing areas for art, culture, and commerce in the city. Its goal is to become a world-class waterfront area comparable to Paris's Left Bank and London's South Bank. <br>\n<br>\nAt the beginning of the 20th century, this area was once a bustling industrial base; The West Bank development strategy under the master planning framework integrates existing and newly constructed buildings within pedestrian-friendly landscape public spaces, creating a vibrant and lively atmosphere. <br>\n<br>\nThe West Bank covers an area of 9.4 square kilometers and, once its planning objectives are achieved, will become Asia's largest cultural and artistic district.<br>\n<br>\nsize: 10X8（rectangle plugin）<br>\n<br>\nThank goodness this plugin finally succeeded! It took such a long time because during the coding process, we encountered a game bug. I'm grateful to my Chinese friend Jiuru for helping me come up with a solution to complete the code, although I didn't end up using his plan. I also want to express my gratitude to the reviewers and LOBBY (maybe the same person) for promptly identifying and resolving the bug.<br>\n<br>\nThere is no night view for now. It will be updated later.<br>\nBefore the night view is updated, the price will be 30 diamonds.<br>\nAnd the reason for the bug fixes of the rectangular plugin. Please upgrade to version 1.12.95.<br>\n<br>\nH3DY1OG0S.",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=teuoWJsWtNBwZHlGWSoT2wU7zZfL9Ocn",
+    "description": "Shanghai, China — The Shanghai office of Danish architectural firm SHL has completed the design of the West Bund Grand Theatre, the first waterfront performance center along Shanghai's West Bund Cultural Corridor. The West Bank Cultural Corridor is located along the Huangpu River in Shanghai, making it one of the fastest-growing areas for art, culture, and commerce in the city. Its goal is to become a world-class waterfront area comparable to Paris's Left Bank and London's South Bank. At the beginning of the 20th century, this area was once a bustling industrial base; The West Bank development strategy under the master planning framework integrates existing and newly constructed buildings within pedestrian-friendly landscape public spaces, creating a vibrant and lively atmosphere. The West Bank covers an area of 9.4 square kilometers and, once its planning objectives are achieved, will become Asia's largest cultural and artistic district. size: 10X8（rectangle plugin） Thank goodness this plugin finally succeeded! It took such a long time because during the coding process, we encountered a game bug. I'm grateful to my Chinese friend Jiuru for helping me come up with a solution to complete the code, although I didn't end up using his plan. I also want to express my gratitude to the reviewers and LOBBY (maybe the same person) for promptly identifying and resolving the bug. The night scene was created by qingyu, an excellent illustrator from China. The price will return to 31 diamonds. And the reason for the bug fixes of the rectangular plugin. Please upgrade to version 1.12.95. H3DY1OG0S.",
+    "descriptionHtml": "Shanghai, China — The Shanghai office of Danish architectural firm SHL has completed the design of the West Bund Grand Theatre, the first waterfront performance center along Shanghai's West Bund Cultural Corridor.<br>\n<br>\nThe West Bank Cultural Corridor is located along the Huangpu River in Shanghai, making it one of the fastest-growing areas for art, culture, and commerce in the city. Its goal is to become a world-class waterfront area comparable to Paris's Left Bank and London's South Bank. <br>\n<br>\nAt the beginning of the 20th century, this area was once a bustling industrial base; The West Bank development strategy under the master planning framework integrates existing and newly constructed buildings within pedestrian-friendly landscape public spaces, creating a vibrant and lively atmosphere. <br>\n<br>\nThe West Bank covers an area of 9.4 square kilometers and, once its planning objectives are achieved, will become Asia's largest cultural and artistic district.<br>\n<br>\nsize: 10X8（rectangle plugin）<br>\n<br>\nThank goodness this plugin finally succeeded! It took such a long time because during the coding process, we encountered a game bug. I'm grateful to my Chinese friend Jiuru for helping me come up with a solution to complete the code, although I didn't end up using his plan. I also want to express my gratitude to the reviewers and LOBBY (maybe the same person) for promptly identifying and resolving the bug.<br>\n<br>\nThe night scene was created by qingyu, an excellent illustrator from China. <br>\nThe price will return to 31 diamonds.<br>\nAnd the reason for the bug fixes of the rectangular plugin. Please upgrade to version 1.12.95.<br>\n<br>\nH3DY1OG0S.",
     "category": "Parks, Sports and Management",
     "price": {
-      "amount": 30,
+      "amount": 31,
       "currency": "diamonds"
     },
     "platforms": [
@@ -5492,19 +5934,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "139.86KB",
-      "bytes": 143217
+      "raw": "204.97KB",
+      "bytes": 209889
     },
     "minVersion": "1.12.95",
     "author": "H3DY1OG0S",
     "authorId": "149434",
-    "uploadDate": "1 Nov 2026, 09:03",
-    "version": "4",
-    "downloads": 1918,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "6",
+    "downloads": 4122,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 11
+      "count": 13
     }
   },
   {
@@ -5704,7 +6146,7 @@
     "authorId": "1102712",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "7",
-    "downloads": 1674,
+    "downloads": 1687,
     "rating": {
       "score": 3,
       "label": "MIXED",
@@ -6668,9 +7110,9 @@
     "name": "Horizon Plaza",
     "url": "https://forum.theotown.com/plugins/list?term=:14825",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=7qwdPg5VilSFUp2YKvNDqQtv9LwpFE7i",
-    "description": "Hello there, I'm Burak! I'm a member of TR Plugins. I'm back with you after a short break. Horizon Plaza features a striking triangular design and an eye-catching nighttime animation. Have fun!",
-    "descriptionHtml": "Hello there, I'm Burak! I'm a member of TR Plugins. I'm back with you after a short break. Horizon Plaza features a striking triangular design and an eye-catching nighttime animation. Have fun!",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=ysntuP0VaSckg2c0tuaFt1QeJHw3nX4Q",
+    "description": "#Free Palestine Hello there, I'm Burak! I'm a member of TR Plugins. I'm back with you after a short break. Horizon Plaza features a striking triangular design and an eye-catching nighttime animation. Have fun!",
+    "descriptionHtml": "#Free Palestine<br>\n<br>\nHello there, I'm Burak! I'm a member of TR Plugins. I'm back with you after a short break. Horizon Plaza features a striking triangular design and an eye-catching nighttime animation. Have fun!",
     "category": "Commercial",
     "price": {
       "amount": 30,
@@ -6688,13 +7130,13 @@
     "minVersion": "Any",
     "author": "Burakplugin",
     "authorId": "1873054",
-    "uploadDate": "19 Oct 2026, 16:14",
-    "version": "3",
-    "downloads": 1108,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "4",
+    "downloads": 1520,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 6
+      "count": 7
     }
   },
   {
@@ -6702,9 +7144,9 @@
     "name": "Meyhi Group Ankara",
     "url": "https://forum.theotown.com/plugins/list?term=:14884",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=hkWNFlLMRhntEcm7eo2GLtIhsPqxdRMP",
-    "description": "Meyhi Group's Ankara headquarters is a truly iconic commercial skyscraper with its classic rectangular design and white columns. I'd also like to thank the entire TR plugins team for their support!",
-    "descriptionHtml": "Meyhi Group's Ankara headquarters is a truly iconic commercial skyscraper with its classic rectangular design and white columns. I'd also like to thank the entire TR plugins team for their support!",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=vfG4Ey3GrFZx684eFy8VYxa6RNFZZiLs",
+    "description": "#Free Palestine Meyhi Group's Ankara headquarters is a truly iconic commercial skyscraper with its classic rectangular design and white columns. I'd also like to thank the entire TR plugins team for their support!",
+    "descriptionHtml": "#Free Palestine<br>\n<br>\nMeyhi Group's Ankara headquarters is a truly iconic commercial skyscraper with its classic rectangular design and white columns. I'd also like to thank the entire TR plugins team for their support!",
     "category": "Commercial",
     "price": {
       "amount": 30,
@@ -6722,13 +7164,13 @@
     "minVersion": "Any",
     "author": "Burakplugin",
     "authorId": "1873054",
-    "uploadDate": "19 Oct 2026, 16:14",
-    "version": "2",
-    "downloads": 1122,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 1550,
     "rating": {
-      "score": 4,
-      "label": "POSITIVE",
-      "count": 5
+      "score": 4.5,
+      "label": "VERY POSITIVE",
+      "count": 6
     }
   },
   {
@@ -6736,9 +7178,9 @@
     "name": "Chapter Finance",
     "url": "https://forum.theotown.com/plugins/list?term=:14885",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=1PiLD5dGN390I26cUpgUnbs4O5doTK98",
-    "description": "Chapter Finance Tower, a skyscraper with a vertical pentagonal design, also boasts an iconic exterior design. And a big thank you to the entire TR plugins team for their support!",
-    "descriptionHtml": "Chapter Finance Tower, a skyscraper with a vertical pentagonal design, also boasts an iconic exterior design. And a big thank you to the entire TR plugins team for their support!",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=SC7BrBQs9dwpqvQxIeXx389krKhDwWEa",
+    "description": "#Free Palestine Chapter Finance Tower, a skyscraper with a vertical pentagonal design, also boasts an iconic exterior design. And a big thank you to the entire TR plugins team for their support!",
+    "descriptionHtml": "#Free Palestine<br>\n<br>\nChapter Finance Tower, a skyscraper with a vertical pentagonal design, also boasts an iconic exterior design. And a big thank you to the entire TR plugins team for their support!",
     "category": "Commercial",
     "price": {
       "amount": 30,
@@ -6756,13 +7198,13 @@
     "minVersion": "Any",
     "author": "Burakplugin",
     "authorId": "1873054",
-    "uploadDate": "19 Oct 2026, 16:14",
-    "version": "2",
-    "downloads": 1580,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 2835,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 6
+      "count": 7
     }
   },
   {
@@ -7347,9 +7789,9 @@
     "name": "GCT tower",
     "url": "https://forum.theotown.com/plugins/list?term=:14826",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=tkn9tbmXepYWXtwEhLVn1yUW55EDRQCq",
-    "description": "Gaziantep, one of the most populous cities in eastern Türkiye, also stands out for its significant commercial opportunities. I am sure you will like it. I would like to thank the entire TR plugins team for their support!",
-    "descriptionHtml": "Gaziantep, one of the most populous cities in eastern Türkiye, also stands out for its significant commercial opportunities. I am sure you will like it. I would like to thank the entire TR plugins team for their support!",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=mycKM1DXqXcMJsK29SJMM6U7C8Q6M5Px",
+    "description": "#Free Palestine Gaziantep, one of the most populous cities in eastern Türkiye, also stands out for its significant commercial opportunities. I am sure you will like it. I would like to thank the entire TR plugins team for their support!",
+    "descriptionHtml": "#Free Palestine<br>\n<br>\nGaziantep, one of the most populous cities in eastern Türkiye, also stands out for its significant commercial opportunities. I am sure you will like it. I would like to thank the entire TR plugins team for their support!",
     "category": "Commercial",
     "price": {
       "amount": 30,
@@ -7367,13 +7809,13 @@
     "minVersion": "Any",
     "author": "Burakplugin",
     "authorId": "1873054",
-    "uploadDate": "7 Oct 2026, 16:07",
-    "version": "2",
-    "downloads": 1782,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 2310,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 8
+      "count": 10
     }
   },
   {
@@ -8457,7 +8899,7 @@
     "authorId": "587116",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 15909,
+    "downloads": 16142,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -9239,7 +9681,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 8087,
+    "downloads": 8155,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -9953,7 +10395,7 @@
     "authorId": "626674",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "14",
-    "downloads": 12387,
+    "downloads": 12484,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -11789,7 +12231,7 @@
     "authorId": "1931483",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "7",
-    "downloads": 6126,
+    "downloads": 6202,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -11869,9 +12311,9 @@
     "name": "Jakarta Public transport",
     "url": "https://forum.theotown.com/plugins/list?term=:14558",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=BGG1oI7lSjqBWSjITWYgScwd8zQ94yso",
-    "description": "Hello everyone, I'd like to introduce the latest plugin from Jakarta. Jakarta's public transportation system is what residents use every day. It includes various types of vehicles, such as buses, LRT trains, and the MRT. Buses: Minitrans Jakarta, School buses, Royaltrans, and Metrotrans Jakarta. Update, addition vehicles buses: Transjakarta Vintage Trains: LRT Jabodebek, and MRT(Metro / underground train). Update, addition vehicles train: LRT Jakarta 📜Note: All assets for this plugin already include night animations and support for diagonal roads. Suggestions and feedback help shape this plugin, enjoy!, and have fun playing!",
-    "descriptionHtml": "Hello everyone, I'd like to introduce the latest plugin from Jakarta. Jakarta's public transportation system is what residents use every day.<br>\n<br>\nIt includes various types of vehicles, such as buses, LRT trains, and the MRT.<br>\nBuses:<br>\nMinitrans Jakarta,<br>\nSchool buses, <br>\nRoyaltrans, <br>\nand Metrotrans Jakarta. <br>\nUpdate, addition vehicles buses:<br>\nTransjakarta Vintage<br>\n<br>\nTrains:<br>\nLRT Jabodebek, <br>\nand MRT(Metro / underground train). <br>\nUpdate, addition vehicles train:<br>\nLRT Jakarta<br>\n<br>\n📜Note:<br>\nAll assets for this plugin already include night animations and support for diagonal roads. Suggestions and feedback help shape this plugin, enjoy!, and have fun playing!",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=1aJKaGJDpO3zxDCdU13rZvUX93M5xXQl",
+    "description": "Version 2.0 beta ⚠️Please read in its entirety!!!⚠️ Introducing transport plugin assets for Jakarta and its surrounding areas (Greater Jakarta/Jabodetabek), categorized according to their respective transport types. Excludes: JakLingko, Commuter Line, Commuter Line Basoetta (Airport Train), and Whoosh. Must be used in combination with: • Indonesia Transport Pack • Angkot Depot (minivan taxi) Credit on: • IK2931 • Yakka • Arya Sancaka 📃Note: Updates and additions to the asset plugin are still ongoing. Please be patient ☺☺",
+    "descriptionHtml": "Version 2.0 beta<br>\n⚠️Please read in its entirety!!!⚠️<br>\n<br>\nIntroducing transport plugin assets for Jakarta and its surrounding areas (Greater Jakarta/Jabodetabek), categorized according to their respective transport types.<br>\n<br>\nExcludes: JakLingko, Commuter Line, Commuter Line Basoetta (Airport Train), and Whoosh.<br>\n<br>\nMust be used in combination with:<br>\n• Indonesia Transport Pack<br>\n• Angkot Depot (minivan taxi)<br>\n<br>\nCredit on:<br>\n• IK2931<br>\n• Yakka<br>\n• Arya Sancaka<br>\n<br>\n📃Note:<br>\nUpdates and additions to the asset plugin are still ongoing. Please be patient ☺☺",
     "category": "Transport",
     "price": {
       "amount": 30,
@@ -11883,19 +12325,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "34.88KB",
-      "bytes": 35717
+      "raw": "45.05KB",
+      "bytes": 46131
     },
     "minVersion": "Any",
     "author": "Arya sancaka",
     "authorId": "1981212",
-    "uploadDate": "19 Oct 2026, 16:14",
-    "version": "31",
-    "downloads": 8608,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "40",
+    "downloads": 10986,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 58
+      "count": 68
     }
   },
   {
@@ -12129,11 +12571,11 @@
     "authorId": "425553",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "9",
-    "downloads": 13027,
+    "downloads": 13089,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 52
+      "count": 51
     }
   },
   {
@@ -15495,7 +15937,7 @@
     "authorId": "1981212",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "14",
-    "downloads": 2981,
+    "downloads": 2992,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -16107,11 +16549,11 @@
     "authorId": "1117299",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "4",
-    "downloads": 16468,
+    "downloads": 16596,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 40
+      "count": 43
     }
   },
   {
@@ -17195,11 +17637,11 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "7",
-    "downloads": 29651,
+    "downloads": 29894,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 105
+      "count": 106
     }
   },
   {
@@ -17977,7 +18419,7 @@
     "authorId": "601724",
     "uploadDate": "5 Dec 2026, 17:47",
     "version": "16",
-    "downloads": 8732,
+    "downloads": 8785,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -18283,11 +18725,11 @@
     "authorId": "1019836",
     "uploadDate": "17 Dec 2026, 15:39",
     "version": "17",
-    "downloads": 25081,
+    "downloads": 25225,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 267
+      "count": 271
     }
   },
   {
@@ -20289,7 +20731,7 @@
     "authorId": "2060627",
     "uploadDate": "27 Nov 2026, 18:43",
     "version": "17",
-    "downloads": 19332,
+    "downloads": 19387,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -21921,7 +22363,7 @@
     "authorId": "152193",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "8",
-    "downloads": 25524,
+    "downloads": 25605,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -22737,7 +23179,7 @@
     "authorId": "1019836",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "5",
-    "downloads": 16292,
+    "downloads": 16346,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -23961,11 +24403,11 @@
     "authorId": "15",
     "uploadDate": "2 Dec 2026, 06:36",
     "version": "15",
-    "downloads": 997353,
+    "downloads": 997460,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 5350
+      "count": 5351
     }
   },
   {
@@ -26340,11 +26782,11 @@
     "authorId": "668518",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "5",
-    "downloads": 7383,
+    "downloads": 7421,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 44
+      "count": 45
     }
   },
   {
@@ -29749,12 +30191,12 @@
   },
   {
     "id": "13544",
-    "name": "Coffee Galore (Subsidy Update)",
+    "name": "Coffee Galore (Sound Update)",
     "url": "https://forum.theotown.com/plugins/list?term=:13544",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=LJS4pmK8mrsAtQ9yAYMsLQjbvfhw1nAV",
-    "description": "UPDATE: Coffee Subsidy! Thanks to our friends at Oclag Beverages™, the prices have been adjusted in order for you to be able to pump coffee into your neighborhood! If you'd like to get your town to be productive while also being cost-effective with the population, you can install our very best Coffee Galorean Machines (trademark pending) to pump coffee into your town 24/7! \"Huh?! Coffee?\" I hear you ask, \"Wouldn't it be cheaper to just pump regular water?\" and we say, \"Yeah, but where's the fun in that?!\" And besides, we at Oclag Beverages™ have managed to bring down the costs of maintenance while still being reasonably affordable to pump beverages like water to your homes! Here's our 3 models of our Coffee Galorean Machines (trademark pending): 1. Big Coffee Cup - 3×3 building. - Initial Cost: ₮10K - Monthly cost: 100₮ - Output: 3000L - Quite noisy at around 20. Just add trees around it to dampen the noise. - Colors included: Red, Blue, Green, Yellow, Orange, Purple, Magenta, and Turquoise. 2. Big Coffee Mug - 2×2 building. - Initial cost: ₮7.5K - Monthly cost: 75₮ (per unit) - Output: 1500L - Noisy at around 10. (Again, add trees.) - Colors included: Black and White. (Coloring ain't cheap, y'know?) 3. Small Coffee Cup (Our cheapest model yet!) - 1×1 building. - Initial cost: ₮5K - Monthly cost: 50₮ (per unit) - Output: 500L - Noisy at around 5. - Skins: OG, Greenleaf, Blue Fox, and Golden Beans All of our models are adjustable in performance, so you can decide how much you want it to pump! But wait, THERE'S MORE! If you decided to get our models now (that's right, all 3 RIGHT NOW,) we'll throw in a complimentary complementary 2×3 statue of a spilled coffee mug! Your, at least 47, constituents will love it! (Costs ₮5.5K initially, and 50₮ to be maintained per unit.) Legal reminder from Oclag Beverages™: Drink responsibly, overconsumption of coffee can lead to arrhythmia and other cardiac-related issues.",
-    "descriptionHtml": "UPDATE: Coffee Subsidy! Thanks to our friends at Oclag Beverages™, the prices have been adjusted in order for you to be able to pump coffee into your neighborhood!<br>\n<br>\nIf you'd like to get your town to be productive while also being cost-effective with the population, you can install our very best Coffee Galorean Machines (trademark pending) to pump coffee into your town 24/7!<br>\n<br>\n\"Huh?! Coffee?\" I hear you ask, \"Wouldn't it be cheaper to just pump regular water?\"  and we say, \"Yeah, but where's the fun in that?!\" And besides, we at Oclag Beverages™ have managed to bring down the costs of maintenance while still being reasonably affordable to pump beverages like water to your homes!<br>\n<br>\nHere's our 3 models of our Coffee Galorean Machines (trademark pending):<br>\n<br>\n1. Big Coffee Cup<br>\n- 3×3 building.<br>\n- Initial Cost: ₮10K<br>\n- Monthly cost: 100₮<br>\n- Output: 3000L<br>\n- Quite noisy at around 20. Just add trees around it to dampen the noise.<br>\n- Colors included: Red, Blue, Green, Yellow, Orange, Purple, Magenta, and Turquoise.<br>\n<br>\n2. Big Coffee Mug<br>\n- 2×2 building.<br>\n- Initial cost: ₮7.5K<br>\n- Monthly cost: 75₮ (per unit)<br>\n- Output: 1500L<br>\n- Noisy at around 10. (Again, add trees.)<br>\n- Colors included: Black and White. (Coloring ain't cheap, y'know?)<br>\n<br>\n3. Small Coffee Cup (Our cheapest model yet!)<br>\n- 1×1 building.<br>\n- Initial cost: ₮5K<br>\n- Monthly cost: 50₮ (per unit)<br>\n- Output: 500L<br>\n- Noisy at around 5.<br>\n- Skins: OG, Greenleaf, Blue Fox, and Golden Beans<br>\n<br>\nAll of our models are adjustable in performance, so you can decide how much you want it to pump!<br>\n<br>\nBut wait, THERE'S MORE! If you decided to get our models now (that's right, all 3 RIGHT NOW,) we'll throw in a complimentary complementary 2×3 statue of a spilled coffee mug! Your, at least 47, constituents will love it! (Costs ₮5.5K initially, and 50₮ to be maintained per unit.)<br>\n<br>\nLegal reminder from Oclag Beverages™: Drink responsibly, overconsumption of coffee can lead to arrhythmia and other cardiac-related issues.",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=lQdQpE0Xm4Ce1ZRsEKKRnL1DmWPuNWnL",
+    "description": "UPDATE: Custom sounds added! (Made by me, and edited in Audacity.) Also, these were supposed to be a part of the plug-in before I declared the finale, but I never figured out how to implement it without losing the box of text. Kudos to Lakan Haraya and Mika_07 for pointing me to the \"sound click\" attribute! If you'd like to get your town to be productive while also being cost-effective with the population, you can install our very best Coffee Galorean Machines (trademark pending) to pump coffee into your town 24/7! \"Huh?! Coffee?\" I hear you ask, \"Wouldn't it be cheaper to just pump regular water?\" and we say, \"Yeah, but where's the fun in that?!\" And besides, we at Oclag Beverages™ have managed to bring down the costs of maintenance while still being reasonably affordable to pump beverages like water to your homes! Here's our 3 models of our Coffee Galorean Machines™: 1. Big Coffee Cup - 3×3 building. - Initial Cost: ₮10K - Monthly cost: 100₮ - Output: 3000L - Noise: 20 - Colors included: Red, Blue, Green, Yellow, Orange, Purple, Magenta, and Turquoise. 2. Big Coffee Mug - 2×2 building. - Initial cost: ₮7.5K - Monthly cost: 75₮ - Output: 1500L - Noise: 10 (Again, add trees.) - Colors included: Black and White. (Coloring ain't cheap, y'know?) 3. Small Coffee Cup (Our cheapest model yet!) - 1×1 building. - Initial cost: ₮5K - Monthly cost: 50₮ - Output: 500L - Noise: 5. - Skins: OG, Greenleaf, Blue Fox, and Golden Beans All of our models are adjustable in performance, so you can decide how much you want it to pump! But wait, THERE'S MORE! If you decided to get our models now (that's right, all 3 RIGHT NOW,) we'll throw in a complimentary complementary 2×3 statue of a spilled coffee mug! Your constituents will love it! (Costs ₮5.5K initially, and 50₮ to be maintained per unit.) Legal reminder from Oclag Beverages™: Drink responsibly, overconsumption of coffee can lead to arrhythmia and other cardiac-related issues.",
+    "descriptionHtml": "UPDATE: Custom sounds added! (Made by me, and edited in Audacity.) Also, these were supposed to be a part of the plug-in before I declared the finale, but I never figured out how to implement it without losing the box of text.<br>\n<br>\nKudos to Lakan Haraya and Mika_07 for pointing me to the \"sound click\" attribute! <br>\n<br>\nIf you'd like to get your town to be productive while also being cost-effective with the population, you can install our very best Coffee Galorean Machines (trademark pending) to pump coffee into your town 24/7!<br>\n<br>\n\"Huh?! Coffee?\" I hear you ask, \"Wouldn't it be cheaper to just pump regular water?\"  and we say, \"Yeah, but where's the fun in that?!\" And besides, we at Oclag Beverages™ have managed to bring down the costs of maintenance while still being reasonably affordable to pump beverages like water to your homes!<br>\n<br>\nHere's our 3 models of our Coffee Galorean Machines™:<br>\n<br>\n1. Big Coffee Cup<br>\n- 3×3 building.<br>\n- Initial Cost: ₮10K<br>\n- Monthly cost: 100₮<br>\n- Output: 3000L<br>\n- Noise: 20<br>\n- Colors included: Red, Blue, Green, Yellow, Orange, Purple, Magenta, and Turquoise.<br>\n<br>\n2. Big Coffee Mug<br>\n- 2×2 building.<br>\n- Initial cost: ₮7.5K<br>\n- Monthly cost: 75₮<br>\n- Output: 1500L<br>\n- Noise: 10 (Again, add trees.)<br>\n- Colors included: Black and White. (Coloring ain't cheap, y'know?)<br>\n<br>\n3. Small Coffee Cup (Our cheapest model yet!)<br>\n- 1×1 building.<br>\n- Initial cost: ₮5K<br>\n- Monthly cost: 50₮<br>\n- Output: 500L<br>\n- Noise: 5.<br>\n- Skins: OG, Greenleaf, Blue Fox, and Golden Beans<br>\n<br>\nAll of our models are adjustable in performance, so you can decide how much you want it to pump!<br>\n<br>\nBut wait, THERE'S MORE! If you decided to get our models now (that's right, all 3 RIGHT NOW,) we'll throw in a complimentary complementary 2×3 statue of a spilled coffee mug! Your constituents will love it! (Costs ₮5.5K initially, and 50₮ to be maintained per unit.)<br>\n<br>\nLegal reminder from Oclag Beverages™: Drink responsibly, overconsumption of coffee can lead to arrhythmia and other cardiac-related issues.",
     "category": "Supply (Energy, Water, Waste Disposal)",
     "price": {
       "amount": 30,
@@ -29766,19 +30208,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "41.69KB",
-      "bytes": 42691
+      "raw": "95.02KB",
+      "bytes": 97300
     },
     "minVersion": "1.12.27",
     "author": "ThaineXylon",
     "authorId": "22978",
-    "uploadDate": "26 Sep 2026, 16:20",
-    "version": "10",
-    "downloads": 2480,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "12",
+    "downloads": 3136,
     "rating": {
-      "score": 3,
-      "label": "MIXED",
-      "count": 14
+      "score": 4,
+      "label": "POSITIVE",
+      "count": 16
     }
   },
   {
@@ -35010,7 +35452,7 @@
     "authorId": "2004065",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "6",
-    "downloads": 7660,
+    "downloads": 7702,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -38818,11 +39260,11 @@
     "authorId": "601724",
     "uploadDate": "23 Dec 2026, 16:20",
     "version": "5",
-    "downloads": 7132,
+    "downloads": 7252,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 77
+      "count": 78
     }
   },
   {
@@ -44167,10 +44609,10 @@
     "name": "Water Background",
     "url": "https://forum.theotown.com/plugins/list?term=:12789",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=1A7oJNfGEt0qq3y9hWoKqr8IR9FhaHQq",
-    "description": "The water background is a background in TheoTown to be water (NOTE: In this plugin when it says \"water\", it's not the water which it uses for supply, it's the water that appears in oceans, seas, lakes, rivers and ...). If you have questions about this plugin, feel free to comment here!",
-    "descriptionHtml": "The water background is a background in TheoTown to be water (NOTE: In this plugin when it says \"water\", it's not the water which it uses for supply, it's the water that appears in oceans, seas, lakes, rivers and ...).<br>\n<br>\nIf you have questions about this plugin, feel free to comment here!",
-    "category": "Other",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=yRfgMwDpj8f8puKhjIfsnEivzqd5VOLF",
+    "description": "The water background is a background in TheoTown to be water (NOTE: In this plugin when it says \"water\", it's not the water which it uses for supply, it's the water that appears in oceans, seas, lakes, rivers and ...). ------------------------------------------------------------------------ If you have question with this plugin, feel free to ask here!",
+    "descriptionHtml": "The water background is a background in TheoTown to be water (NOTE: In this plugin when it says \"water\", it's not the water which it uses for supply, it's the water that appears in oceans, seas, lakes, rivers and ...).<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nIf you have question with this plugin, feel free to ask here!",
+    "category": "Weather and Overlay",
     "price": {
       "amount": 30,
       "currency": "diamonds"
@@ -44187,13 +44629,13 @@
     "minVersion": "Any",
     "author": "Armin Hpj",
     "authorId": "677912",
-    "uploadDate": "11 Feb 2026, 17:00",
-    "version": "2",
-    "downloads": 3795,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "3",
+    "downloads": 4214,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
-      "count": 19
+      "count": 23
     }
   },
   {
@@ -44201,10 +44643,10 @@
     "name": "Lava background",
     "url": "https://forum.theotown.com/plugins/list?term=:8653",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=7CX9yRXNG6mhh64bue02rc8GFzdvq6Gk",
-    "description": "The lava background is a background in TheoTown to be lava. The lava background is not only in TheoTown: -except in TheoTown, the sun is a full of the lava! -The Mercury has some layers in the body of the planet; those layers are just lava! -The Venus has some layers in the body of the planet; those layers are just lava! -Also, the Earth has some layers in the body of the planet; those layers are just lava! -The Mars has some layers in the body of the planet; those layers are just lava! -The latest one, the Jupiter has some layers in the body of the planet; those layers are just lava! If you have questions about this plugin, feel free to comment here!",
-    "descriptionHtml": "The lava background is a background in TheoTown to be lava.<br>\n<br>\nThe lava background is not only in TheoTown:<br>\n-except in TheoTown, the sun is a full of the lava!<br>\n-The Mercury has some layers in the body of the planet; those layers are just lava!<br>\n-The Venus has some layers in the body of the planet; those layers are just lava!<br>\n-Also, the Earth has some layers in the body of the planet; those layers are just lava!<br>\n-The Mars has some layers in the body of the planet; those layers are just lava!<br>\n-The latest one, the Jupiter has some layers in the body of the planet; those layers are just lava!<br>\n<br>\nIf you have questions about this plugin, feel free to comment here!",
-    "category": "Other",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=zHosj6hyEzGLJXmoYwlzLbPsE02ZALBd",
+    "description": "What's new in version 1.1: -Reduced the plugin size from 20 KB to 8 KB. ------------------------------------------------------------------------ The lava background is a background in TheoTown to be lava. ------------------------------------------------------------------------ The lava background is not only in TheoTown: -except in TheoTown, the sun is a full of the lava! -The Mercury has some layers in the body of the planet; those layers are just lava! -The Venus has some layers in the body of the planet; those layers are just lava! -Also, the Earth has some layers in the body of the planet; those layers are just lava! -The Mars has some layers in the body of the planet; those layers are just lava! -The latest one, the Jupiter has some layers in the body of the planet; those layers are just lava! ------------------------------------------------------------------------ If you have question with this plugin, feel free to ask here!",
+    "descriptionHtml": "What's new in version 1.1:<br>\n-Reduced the plugin size from 20 KB to 8 KB.<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nThe lava background is a background in TheoTown to be lava.<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nThe lava background is not only in TheoTown:<br>\n-except in TheoTown, the sun is a full of the lava!<br>\n-The Mercury has some layers in the body of the planet; those layers are just lava!<br>\n-The Venus has some layers in the body of the planet; those layers are just lava!<br>\n-Also, the Earth has some layers in the body of the planet; those layers are just lava!<br>\n-The Mars has some layers in the body of the planet; those layers are just lava!<br>\n-The latest one, the Jupiter has some layers in the body of the planet; those layers are just lava!<br>\n<br>\n------------------------------------------------------------------------<br>\n<br>\nIf you have question with this plugin, feel free to ask here!",
+    "category": "Weather and Overlay",
     "price": {
       "amount": 30,
       "currency": "diamonds"
@@ -44215,15 +44657,15 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "20.03KB",
-      "bytes": 20511
+      "raw": "8.02KB",
+      "bytes": 8212
     },
     "minVersion": "Any",
     "author": "Armin Hpj",
     "authorId": "677912",
-    "uploadDate": "11 Feb 2026, 16:24",
-    "version": "7",
-    "downloads": 1051,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "9",
+    "downloads": 1263,
     "rating": {
       "score": 4,
       "label": "POSITIVE",
@@ -48506,7 +48948,7 @@
     "authorId": "601724",
     "uploadDate": "11 Dec 2026, 02:22",
     "version": "18",
-    "downloads": 15037,
+    "downloads": 15077,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
@@ -77177,9 +77619,9 @@
     "name": "Industrial Tube IDY",
     "url": "https://forum.theotown.com/plugins/list?term=:9386",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=rxAE2GUYl2dHKQp47JYkmtCFGVJY7Tv4",
-    "description": "- - - - - - - - - - - - - - - - - - Hi, this is a new and unique plugin of its kind. In it you will see a number of industrial pipes for your city \\O=O/ - - - - - - - - - - - - - - - - - - There are a number of updates planned in the near future, and you're sure to love the new additions 9_6 - - - - - - - - - - - - - - - - - - Enjoy using it:) - - - - - - - - - - - - - - - - - -",
-    "descriptionHtml": "- - - - - - - - - - - - - - - - - -<br>\nHi, this is a new and unique plugin of its kind. In it you will see a number of industrial pipes for your city \\O=O/<br>\n- - - - - - - - - - - - - - - - - -<br>\nThere are a number of updates planned in the near future, and you're sure to love the new additions  9_6<br>\n- - - - - - - - - - - - - - - - - -<br>\nEnjoy using it:)<br>\n- - - - - - - - - - - - - - - - - -",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=81ywyAsO6ae4coI53c1muh6yE8bXYaRc",
+    "description": "- - - - - - - - - - - - - - - - - - 12 NEW TUBES + OLD TUBES REMODEL! - - - - - - - - - - - - - - - - - - Hi, this is a new update for this unique plugin. In it you will see a number of industrial pipes for your city \\O=O/ - - - - - - - - - - - - - - - - - - There are a number of updates planned in the near future, and you're sure to love the new additions 9_6 - - - - - - - - - - - - - - - - - - Enjoy using it:) - - - - - - - - - - - - - - - - - -",
+    "descriptionHtml": "- - - - - - - - - - - - - - - - - -<br>\n12 NEW TUBES + OLD TUBES REMODEL!<br>\n- - - - - - - - - - - - - - - - - -<br>\nHi, this is a new update for this unique plugin. In it you will see a number of industrial pipes for your city \\O=O/<br>\n- - - - - - - - - - - - - - - - - -<br>\nThere are a number of updates planned in the near future, and you're sure to love the new additions  9_6<br>\n- - - - - - - - - - - - - - - - - -<br>\nEnjoy using it:)<br>\n- - - - - - - - - - - - - - - - - -",
     "category": "Industrial",
     "price": {
       "amount": 30,
@@ -77191,19 +77633,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "134.97KB",
-      "bytes": 138209
+      "raw": "225.24KB",
+      "bytes": 230646
     },
     "minVersion": "Any",
     "author": "IDY createter",
     "authorId": "841693",
-    "uploadDate": "08 Oct 2024, 12:50",
-    "version": "3",
-    "downloads": 67969,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "5",
+    "downloads": 74299,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 140
+      "count": 146
     }
   },
   {
@@ -101790,9 +102232,9 @@
     "name": "Heydar Aliyev Center",
     "url": "https://forum.theotown.com/plugins/list?term=:5799",
     "certified": false,
-    "previewImage": "https://data.theotown.com/get.php?t=pf&name=xGcRz3uNi7Rh3WFGBHQKvc6dhFyrFYfW",
-    "description": "This weird building has alot of stuff inside The Heydar Aliyev Center is a 57,500 m² building complex in Baku, Azerbaijan designed by Iraqi-British architect Zaha Hadid and noted for its distinctive architecture and flowing, curved style that eschews sharp angles and is completed in 2012 Size: 11x11 Category: Landmark Night Animation Included",
-    "descriptionHtml": "This weird building has alot of stuff inside<br>\n<br>\nThe Heydar Aliyev Center is a 57,500 m² building complex in Baku, Azerbaijan designed by Iraqi-British architect Zaha Hadid and noted for its distinctive architecture and flowing, curved style that eschews sharp angles and is completed in 2012<br>\n<br>\nSize: 11x11<br>\nCategory: Landmark<br>\n<br>\nNight Animation Included",
+    "previewImage": "https://data.theotown.com/get.php?t=pf&name=F5BgX662P1fFipJonwHnHY8NJHz7PYip",
+    "description": "This weird building has alot of stuff inside The Heydar Aliyev Center is a 57,500 m² building complex in Baku, Azerbaijan designed by Iraqi-British architect Zaha Hadid and noted for its distinctive architecture and flowing, curved style that eschews sharp angles and is completed in 2012 Update: -New night frame -Slightly better influences Size: 11x11 Category: Landmark Night Animation Included",
+    "descriptionHtml": "This weird building has alot of stuff inside<br>\n<br>\nThe Heydar Aliyev Center is a 57,500 m² building complex in Baku, Azerbaijan designed by Iraqi-British architect Zaha Hadid and noted for its distinctive architecture and flowing, curved style that eschews sharp angles and is completed in 2012<br>\n<br>\nUpdate:<br>\n-New night frame<br>\n-Slightly better influences<br>\n<br>\nSize: 11x11<br>\nCategory: Landmark<br>\n<br>\nNight Animation Included",
     "category": "Award and Special",
     "price": {
       "amount": 30,
@@ -101804,19 +102246,19 @@
       "Desktop (Premium)"
     ],
     "size": {
-      "raw": "53.81KB",
-      "bytes": 55101
+      "raw": "87.79KB",
+      "bytes": 89897
     },
     "minVersion": "Any",
     "author": "Lukasbeenhere",
     "authorId": "152193",
-    "uploadDate": "28 Sep 2022, 10:58",
-    "version": "2",
-    "downloads": 118315,
+    "uploadDate": "30 Dec 2026, 18:45",
+    "version": "5",
+    "downloads": 126515,
     "rating": {
       "score": 4.5,
       "label": "VERY POSITIVE",
-      "count": 253
+      "count": 273
     }
   },
   {
