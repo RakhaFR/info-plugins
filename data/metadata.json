@@ -1,14 +1,16 @@
 {
-  "scrapeDate": "2026-12-30T18:46:07.176Z",
-  "totalPlugins": 5248,
+  "scrapeDate": "2026-12-31T17:00:55.740Z",
+  "totalPlugins": 5253,
   "totalPages": 5,
-  "totalDownloads": 431439425,
+  "totalDownloads": 431450682,
   "certifiedCreators": 592,
   "categoryStats": {
+    "Residential": 799,
+    "Parks, Sports and Management": 369,
+    "Industrial": 133,
+    "Trees": 100,
     "Heightmaps": 6,
-    "Residential": 798,
     "Commercial": 1228,
-    "Trees": 99,
     "Themes": 17,
     "Transport": 277,
     "Packs": 311,
@@ -18,12 +20,10 @@
     "Service (Police, Health Care, Education,...)": 241,
     "Decorations": 445,
     "Tools": 40,
-    "Parks, Sports and Management": 367,
     "Terrain": 56,
     "Religion and Culture": 273,
     "Other": 212,
     "Road decoration": 65,
-    "Industrial": 132,
     "Official Game Extensions": 8,
     "Road": 98,
     "Weather and Overlay": 13,
@@ -31,11 +31,11 @@
     "Shaders": 18
   },
   "ratingStats": {
-    "VERY POSITIVE": 2226,
-    "POSITIVE": 2664,
-    "VERY NEGATIVE": 3,
-    "MIXED": 310,
-    "NEGATIVE": 40
+    "POSITIVE": 2665,
+    "VERY POSITIVE": 2228,
+    "MIXED": 312,
+    "NEGATIVE": 41,
+    "VERY NEGATIVE": 2
   },
   "source": "https://forum.theotown.com/plugins/list"
 }
